@@ -1,0 +1,115 @@
+---
+Name: app-elemental
+After:
+  - '#elementalpageextension'
+  - '#youwilllikeit-elements'
+---
+Page:
+  extensions:
+    - DNADesign\Elemental\Extensions\ElementalPageExtension
+  allowed_elements:
+    - YouWillLikeIT\Elements\Elements\ElementHero
+    - YouWillLikeIT\Elements\Elements\ElementTextMedia
+    - YouWillLikeIT\Elements\Elements\ElementFeatureGrid
+    - YouWillLikeIT\Elements\Elements\ElementCallToAction
+    - YouWillLikeIT\Elements\Elements\ElementFaq
+    - App\Elements\ElementDestinationGrid
+    - App\Elements\ElementArticleTeasers
+    - App\Elements\ElementOffers
+    - App\Elements\ElementAdSlot
+    - DNADesign\ElementalUserForms\Model\ElementForm
+
+# Destination and resort pages: fixed sections come from their own fields, blocks only for extra sections.
+# (allowed_elements would merge with Page's list, so the unwanted blocks are excluded instead.)
+App\Pages\DestinationPage:
+  disallowed_elements:
+    - YouWillLikeIT\Elements\Elements\ElementHero
+    - YouWillLikeIT\Elements\Elements\ElementFeatureGrid
+    - YouWillLikeIT\Elements\Elements\ElementCallToAction
+    - App\Elements\ElementDestinationGrid
+    - App\Elements\ElementArticleTeasers
+    - DNADesign\ElementalUserForms\Model\ElementForm
+
+App\Pages\ResortPage:
+  disallowed_elements:
+    - YouWillLikeIT\Elements\Elements\ElementHero
+    - YouWillLikeIT\Elements\Elements\ElementFeatureGrid
+    - YouWillLikeIT\Elements\Elements\ElementCallToAction
+    - App\Elements\ElementDestinationGrid
+    - App\Elements\ElementArticleTeasers
+    - DNADesign\ElementalUserForms\Model\ElementForm
+
+# Legal texts and magazine articles keep their Content field (no blocks).
+DNADesign\Elemental\Extensions\ElementalPageExtension:
+  ignored_classes:
+    - App\Pages\LegalPage
+    - SilverStripe\Blog\Model\Blog
+    - SilverStripe\Blog\Model\BlogPost
+
+DNADesign\Elemental\Models\BaseElement:
+  inline_editable: false
+  extensions:
+    - YouWillLikeIT\Elements\Extensions\SectionStyleExtension
+    - App\Extensions\Elements\AnchorExtension
+
+DNADesign\Elemental\Controllers\ElementController:
+  include_default_styles: false
+
+# Section styles → Bootstrap classes (module stays framework-agnostic).
+# dark = forest #0E3B2E (cream text 11.3:1), primary = fairway #1E6A4B (white 6.5:1), light = sand #EDE5D3.
+YouWillLikeIT\Elements\Extensions\SectionStyleExtension:
+  background_classes:
+    light: 'bg-sand'
+    dark: 'bg-dark text-bg-dark'
+    primary: 'bg-primary text-bg-primary'
+    image: 'text-bg-dark section--image'
+  spacing_classes:
+    none: ''
+    sm: 'py-5'
+    md: 'py-6 py-lg-7'
+    lg: 'py-7 py-lg-8'
+  width_classes:
+    default: 'container'
+    narrow: 'container container-narrow'
+    full: 'container-fluid px-0'
+
+# Project fields on module elements (module never changed for this site)
+YouWillLikeIT\Elements\Elements\ElementHero:
+  heading_levels: [h1]
+  extensions:
+    - App\Extensions\Elements\EyebrowExtension
+    - App\Extensions\Elements\HeroExtension
+
+YouWillLikeIT\Elements\Elements\ElementFeatureGrid:
+  extensions:
+    - App\Extensions\Elements\EyebrowExtension
+    - App\Extensions\Elements\FeatureGridExtension
+
+YouWillLikeIT\Elements\Elements\ElementTextMedia:
+  extensions:
+    - App\Extensions\Elements\EyebrowExtension
+    - App\Extensions\Elements\TextMediaExtension
+
+YouWillLikeIT\Elements\Elements\ElementCallToAction:
+  extensions:
+    - App\Extensions\Elements\EyebrowExtension
+
+YouWillLikeIT\Elements\Elements\ElementFaq:
+  extensions:
+    - App\Extensions\Elements\EyebrowExtension
+
+App\Elements\ElementDestinationGrid:
+  extensions:
+    - App\Extensions\Elements\EyebrowExtension
+
+App\Elements\ElementArticleTeasers:
+  extensions:
+    - App\Extensions\Elements\EyebrowExtension
+
+App\Elements\ElementOffers:
+  extensions:
+    - App\Extensions\Elements\EyebrowExtension
+
+DNADesign\ElementalUserForms\Model\ElementForm:
+  extensions:
+    - App\Extensions\Elements\ElementFormExtension

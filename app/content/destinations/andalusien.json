@@ -1,0 +1,103 @@
+{
+  "type": "destination",
+  "slug": "andalusien",
+  "title": "Andalusien",
+  "menuTitle": "Andalusien",
+  "country": "Spanien",
+  "region": "europe",
+  "sort": 3,
+  "metaTitle": "Golfurlaub Andalusien: Costa del Sol & Sotogrande",
+  "metaDescription": "Golfurlaub in Andalusien: Valderrama, Finca Cortesin und die besten Plätze der Costa del Sol, beste Reisezeit, Anreise nach Málaga und Tipps für die Golfreise.",
+  "teaser": "Die Costa del Sol zwischen Málaga und Sotogrande hat die höchste Platzdichte Spaniens – mit Ryder-Cup-Geschichte und Golf bis in den Winter.",
+  "facts": {
+    "bestTime": "Feb – Mai, Okt – Nov",
+    "flight": "ca. 3 Std. ab Frankfurt nach Málaga",
+    "climate": "Winter tagsüber meist 16 – 19 °C",
+    "character": "Korkeichen, Hügel, Meerblick"
+  },
+  "months": {
+    "ideal": [
+      2,
+      3,
+      4,
+      5,
+      10,
+      11
+    ],
+    "good": [
+      1,
+      9,
+      12
+    ],
+    "hot": [
+      6,
+      7,
+      8
+    ],
+    "rainy": [],
+    "cool": [],
+    "closed": []
+  },
+  "intro": "<p>Zwischen Málaga und Sotogrande reiht sich an der Costa del Sol ein Platz an den nächsten. Die Region nennt sich selbst gern „Costa del Golf“, und der Name ist nicht übertrieben: Hier fand 1997 der erste Ryder Cup auf dem europäischen Festland statt, und mehrere Plätze gehören regelmäßig zu den besten des Kontinents.</p><p>Marbella und Estepona bieten Strände, Promenaden und Luxushotels, Sotogrande ruhige Villenviertel mit Polo- und Yachthafen. Im Hinterland liegen weiße Dörfer wie Ronda und Casares – lohnende Ausflüge für Ruhetage.</p>",
+  "courses": [
+    {
+      "name": "Real Club Valderrama",
+      "holes": 18,
+      "architect": "Robert Trent Jones Sr.",
+      "location": "Sotogrande",
+      "text": "Austragungsort des Ryder Cup 1997, enge Fairways zwischen Korkeichen, extrem schnelle Grüns. Startzeiten für Gäste nur begrenzt."
+    },
+    {
+      "name": "Real Club de Golf Sotogrande",
+      "holes": 18,
+      "architect": "Robert Trent Jones Sr.",
+      "location": "Sotogrande",
+      "text": "Der ältere Bruder Valderramas: großzügig, klassisch, mit viel Wasser im Spiel."
+    },
+    {
+      "name": "Finca Cortesin",
+      "holes": 18,
+      "architect": "Cabell Robinson",
+      "location": "Casares",
+      "text": "Breiter, langer Platz in den Hügeln über dem Meer; Gastgeber der Solheim Cup 2023."
+    },
+    {
+      "name": "La Reserva Club Sotogrande",
+      "holes": 18,
+      "architect": "Cabell Robinson",
+      "location": "Sotogrande",
+      "text": "Moderner Platz mit weiten Ausblicken bis Gibraltar und Afrika."
+    }
+  ],
+  "sections": [
+    {
+      "title": "Basis wählen",
+      "html": "<p>Wer vor allem die Spitzenplätze rund um Sotogrande spielen will, wohnt dort oder in Estepona. Marbella liegt zentral und bietet das größte Hotel- und Restaurantangebot; von dort sind auch die Plätze bei Mijas und Benahavís schnell erreicht.</p>"
+    },
+    {
+      "title": "Abseits des Platzes",
+      "html": "<p>Ronda mit seiner Schlucht, die weißen Dörfer im Hinterland und Málagas Altstadt mit dem Picasso-Museum sind gut als Tagesausflug erreichbar. Gibraltar liegt nur wenige Minuten von Sotogrande entfernt; für die Einreise den Personalausweis mitnehmen.</p>"
+    }
+  ],
+  "faq": [
+    [
+      "Kann man in Valderrama als Gast spielen?",
+      "Ja, aber nur zu bestimmten Zeiten und mit begrenzten Startzeiten. Frühzeitig direkt beim Club oder über einen Reiseveranstalter anfragen."
+    ],
+    [
+      "Ist Andalusien im Winter zum Golfen geeignet?",
+      "Ja. Von November bis Februar ist es tagsüber meist mild. Einzelne Regentage sind möglich, Frost ist an der Küste selten."
+    ]
+  ],
+  "sources": [
+    {
+      "title": "Andalucía – Golf",
+      "url": "https://www.andalucia.org/"
+    },
+    {
+      "title": "Real Club Valderrama",
+      "url": "https://www.valderrama.com/"
+    }
+  ],
+  "factsCheckedAt": "2026-12-17"
+}

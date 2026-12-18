@@ -1,0 +1,22 @@
+{
+  "type": "resort",
+  "slug": "monte-rei",
+  "destination": "algarve",
+  "title": "Monte Rei Golf & Country Club",
+  "metaTitle": "Monte Rei: Golf an der Ost-Algarve (Nicklaus)",
+  "metaDescription": "Monte Rei Golf & Country Club an der Ost-Algarve: Jack Nicklaus' North Course, Lage im Hinterland von Vila Nova de Cacela und Tipps für Startzeiten und Anreise.",
+  "teaser": "Der North Course von Jack Nicklaus im Hinterland der Ost-Algarve gilt als einer der bestgepflegten Plätze Portugals.",
+  "location": "Vila Nova de Cacela, Ost-Algarve",
+  "website": "",
+  "hotelStars": 0,
+  "highlights": ["North Course von Jack Nicklaus, eröffnet 2007", "Lage im Hügelland zwischen Serra do Caldeirão und Atlantik", "Unterkunft in Villen direkt auf dem Gelände"],
+  "intro": "<p>Monte Rei liegt abseits der belebten Küste im Hinterland der Ost-Algarve. Der North Course wurde von Jack Nicklaus entworfen und 2007 eröffnet; er gilt seitdem als einer der besten Plätze Portugals.</p><p>Die Anlage ist ruhig und großzügig angelegt – ideal für Golfer, die Abstand von den vollen Plätzen im Zentrum der Algarve suchen.</p>",
+  "courses": [
+    {"name": "Monte Rei – North Course", "holes": 18, "par": 72, "architect": "Jack Nicklaus", "location": "Vila Nova de Cacela", "text": "Großzügiger Championship-Platz mit viel Wasser und makellosem Pflegezustand."}
+  ],
+  "sections": [],
+  "faq": [["Wie weit ist Monte Rei vom Flughafen Faro entfernt?", "Rund 50 Kilometer, je nach Verkehr etwa 40 bis 50 Minuten mit dem Auto."]],
+  "image": null,
+  "sources": [{"title": "Planet Golf – Monte Rei North", "url": "https://www.planetgolf.com/courses/portugal/monte-rei-golf-and-country-club/north-course"}],
+  "factsCheckedAt": "2026-12-17"
+}

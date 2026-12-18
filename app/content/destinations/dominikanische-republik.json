@@ -1,0 +1,103 @@
+{
+  "type": "destination",
+  "slug": "dominikanische-republik",
+  "title": "Dominikanische Republik",
+  "menuTitle": "Dominikanische Republik",
+  "country": "Dominikanische Republik",
+  "region": "americas",
+  "sort": 13,
+  "metaTitle": "Golfurlaub Dominikanische Republik: Plätze & Resorts",
+  "metaDescription": "Golfurlaub in der Dominikanischen Republik: Teeth of the Dog, Punta Espada und Corales, beste Reisezeit Dezember bis April und Tipps zu Golfresorts.",
+  "teaser": "Pete Dyes „Teeth of the Dog“, Klippenlöcher in Cap Cana und karibische Strände – die beste Golfkombination der Karibik.",
+  "facts": {
+    "bestTime": "Dez – Apr",
+    "flight": "ca. 10 Std. ab Frankfurt nach Punta Cana",
+    "climate": "Ganzjährig 27 – 31 °C",
+    "character": "Karibikküste, Klippen, Palmen"
+  },
+  "months": {
+    "ideal": [
+      12,
+      1,
+      2,
+      3,
+      4
+    ],
+    "good": [
+      5,
+      6,
+      7,
+      11
+    ],
+    "hot": [],
+    "rainy": [
+      8,
+      9,
+      10
+    ],
+    "cool": [],
+    "closed": []
+  },
+  "intro": "<p>Die Dominikanische Republik hat sich zum wichtigsten Golfziel der Karibik entwickelt. Die bekanntesten Plätze liegen im Osten der Insel zwischen La Romana und Punta Cana, oft direkt am Meer und fast immer in großen Resorts mit eigenem Strand.</p><p>Für Golfer aus Europa ist die Zeit von Dezember bis April ideal: trocken, warm und außerhalb der Hurrikansaison.</p>",
+  "courses": [
+    {
+      "name": "Casa de Campo – Teeth of the Dog",
+      "holes": 18,
+      "architect": "Pete Dye",
+      "location": "La Romana",
+      "text": "Sieben Löcher direkt an der Karibikküste – für viele der beste Platz der Karibik."
+    },
+    {
+      "name": "Punta Espada Golf Club",
+      "holes": 18,
+      "architect": "Jack Nicklaus",
+      "location": "Cap Cana",
+      "text": "Acht Löcher am Meer, Abschläge über Buchten und Klippen."
+    },
+    {
+      "name": "Corales Golf Course",
+      "holes": 18,
+      "architect": "Tom Fazio",
+      "location": "Puntacana Resort",
+      "text": "Austragungsort der Corales Puntacana Championship der PGA Tour; die letzten Löcher über die „Devil’s Elbow“-Bucht."
+    },
+    {
+      "name": "La Cana Golf Course",
+      "holes": 27,
+      "architect": "P. B. Dye",
+      "location": "Puntacana Resort",
+      "text": "Drei Neun-Loch-Schleifen, mehrere mit Meerblick, für Resortgäste gut verfügbar."
+    }
+  ],
+  "sections": [
+    {
+      "title": "Resortwahl",
+      "html": "<p>Casa de Campo in La Romana ist ein eigenes kleines Städtchen mit drei Plätzen und Hafen. Rund um Punta Cana liegen Cap Cana und das Puntacana Resort – näher am Flughafen und mit großer Hotelauswahl. Für eine Woche lassen sich beide Regionen gut kombinieren.</p>"
+    },
+    {
+      "title": "Abseits des Platzes",
+      "html": "<p>Bootsausflüge zur Isla Saona, das Künstlerdorf Altos de Chavón bei Casa de Campo und die Kolonialstadt Santo Domingo, älteste europäische Stadt Amerikas, lassen sich gut mit Golftagen kombinieren.</p>"
+    }
+  ],
+  "faq": [
+    [
+      "Wann ist Hurrikansaison in der Karibik?",
+      "Von Juni bis November, mit Schwerpunkt August bis Oktober. Die beste Golfzeit liegt von Dezember bis April."
+    ],
+    [
+      "Kann man Teeth of the Dog ohne Hotelaufenthalt spielen?",
+      "Startzeiten werden bevorzugt an Gäste von Casa de Campo vergeben. Ohne Übernachtung vorab beim Resort anfragen."
+    ]
+  ],
+  "sources": [
+    {
+      "title": "Go Dominican Republic",
+      "url": "https://www.godominicanrepublic.com/"
+    },
+    {
+      "title": "Casa de Campo",
+      "url": "https://www.casadecampo.com.do/"
+    }
+  ],
+  "factsCheckedAt": "2026-12-17"
+}

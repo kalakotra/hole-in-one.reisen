@@ -1,0 +1,130 @@
+// Hero (home, compact) on forest green
+.element--elementhero { background: $forest; color: $cream; }
+
+.hero {
+    padding-block: 2.5rem 4rem;
+
+    &__title {
+        margin-bottom: 0;
+        color: $cream;
+        font-size: clamp(2.5rem, 1.5rem + 3.4vw, 4rem);
+        line-height: 1.05;
+    }
+
+    &__accent { color: $gold-light; }
+
+    &__lead {
+        max-width: 36rem;
+        margin: 1.5rem 0 0;
+        color: $cream-muted;
+    }
+
+    &--compact {
+        padding-block: 2rem 3.5rem;
+
+        .hero__title { font-size: clamp(2.25rem, 1.5rem + 2.6vw, 3.75rem); }
+    }
+
+    &--home {
+        padding-block: 3.5rem 5.5rem;
+
+        @include media-breakpoint-down(lg) { padding-block: 2rem 3rem; }
+    }
+
+    &__media { position: relative; }
+
+    &__frame {
+        overflow: hidden;
+        border-radius: $border-radius-xl;
+        background: #1e4a3b;
+        aspect-ratio: 4 / 5;
+
+        @include media-breakpoint-down(lg) { aspect-ratio: 4 / 3; }
+    }
+
+    &__image { width: 100%; height: 100%; object-fit: cover; }
+}
+
+.hero-feature {
+    position: absolute;
+    left: -3rem;
+    bottom: 2.5rem;
+    display: flex;
+    flex-direction: column;
+    gap: .35rem;
+    width: 18rem;
+    padding: 1.25rem 1.5rem;
+    border-radius: $border-radius-lg;
+    background: $cream;
+    color: $ink;
+    text-decoration: none;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, .25);
+
+    &__eyebrow { margin: 0; color: $gold-ink !important; }
+    &__title { font-family: $headings-font-family; font-size: 1.5rem; font-weight: 600; line-height: 1.2; }
+    &__text { color: $muted; font-size: .9375rem; }
+    &:hover .hero-feature__title { text-decoration: underline; }
+
+    @include media-breakpoint-down(lg) {
+        position: relative;
+        left: auto;
+        bottom: auto;
+        width: auto;
+        margin: -2.5rem 1rem 0;
+    }
+}
+
+.hero-search {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .75rem;
+    max-width: 36rem;
+    margin-top: 2rem;
+    padding: .75rem;
+    border-radius: $border-radius-lg;
+    background: $cream;
+
+    &__field {
+        display: flex;
+        flex: 1 1 10rem;
+        flex-direction: column;
+        padding: .25rem .75rem;
+
+        & + & { border-left: 1px solid $gray-400; }
+
+        @include media-breakpoint-down(sm) { & + & { border-left: 0; border-top: 1px solid $gray-400; } }
+    }
+
+    &__label { color: $muted; font-size: .75rem; font-weight: 600; }
+
+    &__select {
+        min-height: 2.25rem;
+        padding: 0;
+        border: 0;
+        background: transparent;
+        color: $ink;
+        font-weight: 500;
+        cursor: pointer;
+    }
+
+    &__btn { flex: 1 1 100%; }
+
+    @include media-breakpoint-up(sm) {
+        &__btn { flex: 0 0 auto; padding-inline: 1.75rem; border-radius: $border-radius; }
+    }
+}
+
+// Buttons in blocks: first = main, others = outline
+.cta-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .75rem;
+}
+
+.cta-btn-main { @include button-variant($fairway, $fairway, $white, $fairway-dark, $fairway-dark, $white); }
+.cta-btn-alt { @include button-outline-variant($fairway, $white, $fairway, $fairway); }
+
+.cta-buttons--dark {
+    .cta-btn-main { @include button-variant($gold, $gold, $forest, lighten($gold, 6%), lighten($gold, 6%), $forest); }
+    .cta-btn-alt { @include button-outline-variant($gold-light, $forest, $gold-light, $gold-light); color: $cream; }
+}

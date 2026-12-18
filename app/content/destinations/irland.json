@@ -1,0 +1,107 @@
+{
+  "type": "destination",
+  "slug": "irland",
+  "title": "Irland",
+  "country": "Irland",
+  "region": "europe",
+  "sort": 5,
+  "metaTitle": "Golfreise Irland: Ballybunion, Lahinch & Old Head",
+  "metaDescription": "Golfreise nach Irland: Ballybunion, Lahinch, Old Head of Kinsale und die schönsten Links an der Westküste, beste Reisezeit und Tipps für Ihre Rundreise.",
+  "teaser": "Wilde Links an der Atlantikküste, herzliche Clubhäuser und Plätze in grandioser Lage – die Westküste Irlands ist eine Golfrundreise wie aus dem Bilderbuch.",
+  "facts": {
+    "bestTime": "Mai – Sep",
+    "flight": "ca. 2 Std. ab Frankfurt nach Dublin oder Shannon",
+    "climate": "Sommer tagsüber 15 – 19 °C, wechselhaft",
+    "character": "Links, Dünen, Klippen"
+  },
+  "months": {
+    "ideal": [
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "good": [
+      4,
+      10
+    ],
+    "hot": [],
+    "rainy": [],
+    "cool": [
+      1,
+      2,
+      3,
+      11,
+      12
+    ],
+    "closed": []
+  },
+  "intro": "<p>Irland ist Schottlands lockerer Nachbar: ebenso viele erstklassige Links, aber weniger Förmlichkeit im Clubhaus. Die klassische Golfreise führt an der Westküste entlang – von Lahinch im County Clare über Ballybunion und die Dingle-Halbinsel bis nach Waterville und Kinsale im Süden.</p><p>Die Plätze liegen weit auseinander, die Landschaft dazwischen ist aber Teil des Erlebnisses. Für eine Rundreise plant man am besten jeden Tag einen Platz und einen Ortswechsel jeden zweiten Tag ein.</p>",
+  "courses": [
+    {
+      "name": "Ballybunion – Old Course",
+      "holes": 18,
+      "location": "Ballybunion, County Kerry",
+      "text": "Riesige Dünen und Löcher entlang der Atlantikküste; gilt vielen als einer der besten Links der Welt."
+    },
+    {
+      "name": "Lahinch – Old Course",
+      "holes": 18,
+      "architect": "Old Tom Morris, Alister MacKenzie",
+      "location": "Lahinch, County Clare",
+      "text": "Berühmt für blinde Schläge über die Dünen „Klondyke“ und „Dell“ – und für die Ziegen, die angeblich das Wetter vorhersagen."
+    },
+    {
+      "name": "Old Head of Kinsale",
+      "holes": 18,
+      "location": "Kinsale, County Cork",
+      "text": "Auf einer Landzunge gebaut, die weit in den Atlantik ragt; mehrere Löcher spielen direkt an der Klippenkante."
+    },
+    {
+      "name": "Waterville Golf Links",
+      "holes": 18,
+      "architect": "Eddie Hackett",
+      "location": "Waterville, County Kerry",
+      "text": "Abgelegener Links am Ring of Kerry, lange Par 4 und viel Ruhe."
+    },
+    {
+      "name": "The European Club",
+      "holes": 18,
+      "architect": "Pat Ruddy",
+      "location": "Brittas Bay, County Wicklow",
+      "text": "Der Platz des Architekten selbst – wild, ehrlich und nur eine Stunde südlich von Dublin."
+    }
+  ],
+  "sections": [
+    {
+      "title": "Route für eine Woche",
+      "html": "<p>Ankunft in Shannon, zwei Nächte in Lahinch, dann über Ballybunion nach Kerry mit Waterville, zum Schluss Kinsale und Rückflug ab Cork oder Dublin. Für die Fahrten auf den schmalen Landstraßen mehr Zeit einplanen, als das Navi anzeigt.</p>"
+    },
+    {
+      "title": "Abseits des Platzes",
+      "html": "<p>Zwischen den Runden: die Cliffs of Moher bei Lahinch, der Ring of Kerry und die Dingle-Halbinsel, abends Live-Musik im Pub. Viele Clubhäuser sind offen und herzlich – ein Pint nach der Runde gehört dazu.</p>"
+    }
+  ],
+  "faq": [
+    [
+      "Brauche ich in Irland ein Auto?",
+      "Für eine Rundreise entlang der Westküste ja – oder einen Fahrer, den viele Golfreiseveranstalter anbieten. Linksverkehr beachten."
+    ],
+    [
+      "Ist Nordirland mit Royal County Down und Royal Portrush Teil dieser Seite?",
+      "Nein, diese Seite behandelt die Republik Irland. Royal County Down und Royal Portrush liegen in Nordirland und lassen sich aber gut mit einer Reise ab Dublin verbinden."
+    ]
+  ],
+  "sources": [
+    {
+      "title": "Ireland.com – Golf",
+      "url": "https://www.ireland.com/"
+    },
+    {
+      "title": "Lahinch Golf Club",
+      "url": "https://www.lahinchgolf.com/"
+    }
+  ],
+  "factsCheckedAt": "2026-12-17"
+}

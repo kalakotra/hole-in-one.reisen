@@ -1,0 +1,9 @@
+---
+Name: app-routes
+After:
+  - '#rootroutes'
+  - '#coreroutes'
+---
+SilverStripe\Control\Director:
+  rules:
+    'robots.txt': 'App\Control\RobotsController'

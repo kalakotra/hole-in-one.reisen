@@ -1,0 +1,45 @@
+---
+Name: myproject
+---
+SilverStripe\Core\Manifest\ModuleManifest:
+  project: app
+
+SilverStripe\i18n\i18n:
+  default_locale: de_DE
+
+---
+Name: holeinone-theme
+After:
+  - '#rootroutes'
+  - '#coreroutes'
+---
+SilverStripe\View\SSViewer:
+  themes:
+    - 'holeinone'
+    - '$default'
+
+Atwx\ViteHelper\Helper\ViteHelper:
+  manifest_path: '/app/client/dist/.vite/manifest.json'
+  output_url: '/app/client/dist/'
+  editor_css: 'app/client/src/scss/editor.scss'
+
+SilverStripe\CMS\Model\SiteTree:
+  # Page tree comes from App\Tasks\SeedSiteTask
+  create_default_pages: false
+
+SilverStripe\SiteConfig\SiteConfig:
+  extensions:
+    - App\Extensions\SiteConfigExtension
+
+# Magazin (silverstripe/blog): extra article fields, reading time, table of contents, in-content ad split.
+SilverStripe\Blog\Model\BlogPost:
+  extensions:
+    - App\Extensions\BlogPostExtension
+
+SilverStripe\Blog\Model\Blog:
+  extensions:
+    - App\Extensions\BlogExtension
+
+# Sender for userforms notifications (otherwise "no-reply@<host:port>" breaks RFC validation on some hosts)
+SilverStripe\Control\Email\Email:
+  admin_email: 'noreply@hole-in-one.reisen'

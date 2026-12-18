@@ -1,0 +1,101 @@
+{
+  "type": "destination",
+  "slug": "dubai",
+  "title": "Dubai",
+  "country": "Vereinigte Arabische Emirate",
+  "region": "asia",
+  "sort": 7,
+  "metaTitle": "Golfurlaub Dubai: Wüstenplätze, Flutlicht & Reisezeit",
+  "metaDescription": "Golfurlaub in Dubai: Emirates Golf Club, Jumeirah Golf Estates und Dubai Creek, beste Reisezeit von November bis März und Tipps für Golf unter Flutlicht.",
+  "teaser": "Smaragdgrüne Fairways in der Wüste, Flutlichtrunden am Abend und Luxushotels – Dubai ist das Winterziel für Golfer mit Anspruch.",
+  "facts": {
+    "bestTime": "Nov – Mär",
+    "flight": "ca. 6 Std. ab Frankfurt",
+    "climate": "Winter tagsüber 24 – 28 °C",
+    "character": "Wüste, Seen, Flutlicht"
+  },
+  "months": {
+    "ideal": [
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "good": [
+      4,
+      10
+    ],
+    "hot": [
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "rainy": [],
+    "cool": [],
+    "closed": []
+  },
+  "intro": "<p>Dubai hat in wenigen Jahrzehnten aus Sand Golfplätze gemacht, die auf der DP World Tour zu Hause sind. Im europäischen Winter ist das Wetter verlässlich warm und trocken, und mehrere Anlagen haben Flutlicht – eine Runde nach Sonnenuntergang gehört zum Programm.</p><p>Die Plätze liegen nah beieinander und sind von den Hotels an der Küste in 20 bis 40 Minuten erreichbar. Nach der Runde warten Strand, Wüstenausflug oder die Altstadt am Creek.</p>",
+  "courses": [
+    {
+      "name": "Emirates Golf Club – Majlis",
+      "holes": 18,
+      "architect": "Karl Litten",
+      "location": "Dubai Marina",
+      "text": "1988 als erster Rasenplatz der Region eröffnet, Heimat des Dubai Desert Classic; das Clubhaus erinnert an Beduinenzelte."
+    },
+    {
+      "name": "Jumeirah Golf Estates – Earth",
+      "holes": 18,
+      "architect": "Greg Norman",
+      "location": "Jumeirah Golf Estates",
+      "text": "Austragungsort des Saisonfinales der DP World Tour."
+    },
+    {
+      "name": "Dubai Creek Golf & Yacht Club",
+      "holes": 18,
+      "location": "Deira, am Creek",
+      "text": "Zentral gelegen mit Blick auf Skyline und Yachthafen; das Clubhaus in Form von Segeln ist ein Wahrzeichen der Stadt."
+    },
+    {
+      "name": "Trump International Golf Club Dubai",
+      "holes": 18,
+      "architect": "Gil Hanse",
+      "location": "Damac Hills",
+      "text": "Moderner Platz im Süden der Stadt mit großzügigen Fairways."
+    }
+  ],
+  "sections": [
+    {
+      "title": "Gut zu wissen",
+      "html": "<p>Golfcarts sind auf den meisten Plätzen Pflicht. Kleiderregeln werden ernst genommen: Kragenhemd, keine Jeans. In den Sommermonaten bieten viele Clubs deutlich günstigere Greenfees, dann aber nur früh morgens oder unter Flutlicht.</p>"
+    },
+    {
+      "title": "Abseits des Platzes",
+      "html": "<p>Altstadt und Souks am Creek, ein Abendessen in der Wüste, Strandtage an der Jumeirah-Küste oder ein Ausflug nach Abu Dhabi: Dubai bietet für Ruhetage mehr Programm als die meisten Golfziele. Zwischen Hotel und Platz fährt man meist mit dem Taxi oder Fahrdienst.</p>"
+    }
+  ],
+  "faq": [
+    [
+      "Wann ist die beste Reisezeit für Golf in Dubai?",
+      "November bis März. Ab Mai wird es tagsüber zu heiß; dann nur früh am Morgen oder abends unter Flutlicht spielen."
+    ],
+    [
+      "Gibt es Golf unter Flutlicht?",
+      "Ja, mehrere Plätze in Dubai sind beleuchtet und bieten Startzeiten bis in den späten Abend."
+    ]
+  ],
+  "sources": [
+    {
+      "title": "Visit Dubai – Golf",
+      "url": "https://www.visitdubai.com/"
+    },
+    {
+      "title": "Dubai Golf",
+      "url": "https://www.dubaigolf.com/"
+    }
+  ],
+  "factsCheckedAt": "2026-12-17"
+}

@@ -1,0 +1,104 @@
+{
+  "type": "destination",
+  "slug": "belek",
+  "title": "Belek",
+  "menuTitle": "Belek",
+  "country": "Türkei",
+  "region": "europe",
+  "sort": 6,
+  "metaTitle": "Golfurlaub Belek: Türkische Riviera & beste Plätze",
+  "metaDescription": "Golfurlaub in Belek an der Türkischen Riviera: Carya, Lykia Links, Montgomerie Maxx Royal und mehr, beste Reisezeit, Anreise nach Antalya und Resort-Tipps.",
+  "teaser": "Ein Dutzend Plätze in Laufnähe großer All-inclusive-Resorts – Belek ist das Golfziel für Gruppen, Paare und alle, die viel Golf für ihr Geld wollen.",
+  "facts": {
+    "bestTime": "Mär – Mai, Okt – Nov",
+    "flight": "ca. 3,5 Std. ab Frankfurt nach Antalya",
+    "climate": "Frühjahr tagsüber 18 – 25 °C",
+    "character": "Pinienwald, Heide, Links"
+  },
+  "months": {
+    "ideal": [
+      3,
+      4,
+      5,
+      10,
+      11
+    ],
+    "good": [
+      1,
+      2,
+      9,
+      12
+    ],
+    "hot": [
+      6,
+      7,
+      8
+    ],
+    "rainy": [],
+    "cool": [],
+    "closed": []
+  },
+  "intro": "<p>Belek, eine halbe Stunde östlich von Antalya, ist in nur zwei Jahrzehnten zu einem der größten Golfziele Europas geworden. Die meisten Plätze liegen in einem schmalen Streifen zwischen Pinienwald und Strand, direkt neben großen Resorthotels, die Greenfees oft schon im Paket haben.</p><p>Das macht Belek ideal für Golfgruppen: kurze Wege, viele Plätze, Hotels mit Spa und Restaurants – und Preise, die deutlich unter denen in Portugal oder Spanien liegen.</p>",
+  "courses": [
+    {
+      "name": "Carya Golf Club",
+      "holes": 18,
+      "architect": "Thomson Perrett & Lobb (Peter Thomson)",
+      "location": "Belek",
+      "text": "Heideplatz auf Sandhügeln, 2008 eröffnet – der erste vollständig mit Flutlicht ausgestattete 18-Loch-Platz Europas.",
+      "website": ""
+    },
+    {
+      "name": "Lykia Links",
+      "holes": 18,
+      "architect": "Perry Dye",
+      "location": "Denizyaka, östlich von Belek",
+      "text": "Der einzige echte Links der Türkei, 2008 direkt an den Dünen am Mittelmeer eröffnet."
+    },
+    {
+      "name": "Montgomerie Maxx Royal",
+      "holes": 18,
+      "architect": "Colin Montgomerie, European Golf Design",
+      "location": "Belek",
+      "text": "Breiter Resortplatz mit großen Grüns, Austragungsort der Turkish Airlines Open 2013 und 2014."
+    },
+    {
+      "name": "Antalya Golf Club – Sultan",
+      "holes": 18,
+      "architect": "European Golf Design",
+      "location": "Belek",
+      "text": "Zusammen mit dem Pasha-Platz eine 36-Loch-Anlage im Pinienwald."
+    }
+  ],
+  "sections": [
+    {
+      "title": "All-inclusive und Golf",
+      "html": "<p>Viele Resorts verkaufen Pakete mit einer festen Zahl an Greenfees, Shuttles und Startzeitgarantie. Vor der Buchung prüfen, welche Plätze im Paket enthalten sind – nicht jedes Hotel hat Zugang zu allen Anlagen zu gleichen Konditionen.</p>"
+    },
+    {
+      "title": "Abseits des Platzes",
+      "html": "<p>Die antiken Städte Aspendos mit seinem Theater und Perge liegen nur wenige Kilometer von Belek entfernt, Antalyas Altstadt Kaleiçi ist in einer halben Stunde erreicht. Für Ruhetage bieten die großen Resorts Spa, Strand und eigene Restaurants.</p>"
+    }
+  ],
+  "faq": [
+    [
+      "Kann man in Belek im Sommer Golf spielen?",
+      "Ja, aber zur Mittagszeit wird es sehr heiß. Im Sommer frühe Startzeiten oder die Flutlichtrunde auf Carya wählen."
+    ],
+    [
+      "Wie weit ist es vom Flughafen?",
+      "Vom Flughafen Antalya nach Belek sind es etwa 30 bis 40 Minuten mit dem Transfer."
+    ]
+  ],
+  "sources": [
+    {
+      "title": "GoTürkiye – Golf",
+      "url": "https://goturkiye.com/golf"
+    },
+    {
+      "title": "Lykia Links – Perry Dye (ASGCA)",
+      "url": "https://asgca.org/perry-dye-asgca-opens-new-golf-course-in-turkey/"
+    }
+  ],
+  "factsCheckedAt": "2026-12-17"
+}

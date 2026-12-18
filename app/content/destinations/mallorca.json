@@ -1,0 +1,101 @@
+{
+  "type": "destination",
+  "slug": "mallorca",
+  "title": "Mallorca",
+  "country": "Spanien",
+  "region": "europe",
+  "sort": 2,
+  "metaTitle": "Golfurlaub Mallorca: Golfplätze, Reisezeit & Tipps",
+  "metaDescription": "Golfurlaub auf Mallorca: die besten Golfplätze von Alcanada bis Son Gual, beste Reisezeit im Frühjahr und Herbst, kurze Anreise und Tipps für Ihre Golfreise.",
+  "teaser": "Kurze Anreise, gut zwanzig Plätze auf einer Insel und Frühlingswetter schon im März – Mallorca ist das schnellste Golfziel im Süden.",
+  "facts": {
+    "bestTime": "Mär – Mai, Sep – Nov",
+    "flight": "ca. 2 Std. ab Frankfurt nach Palma",
+    "climate": "Frühjahr tagsüber 17 – 23 °C",
+    "character": "Meerblick, Berge, Parkland"
+  },
+  "months": {
+    "ideal": [
+      3,
+      4,
+      5,
+      9,
+      10,
+      11
+    ],
+    "good": [
+      2,
+      12
+    ],
+    "hot": [
+      6,
+      7,
+      8
+    ],
+    "rainy": [],
+    "cool": [
+      1
+    ],
+    "closed": []
+  },
+  "intro": "<p>Kaum ein Golfziel ist von Deutschland aus so schnell erreicht wie Mallorca: Früh am Morgen losfliegen, mittags abschlagen. Auf der Insel verteilen sich gut zwanzig Plätze, die meisten im Südwesten rund um Palma und Calvià, einige der besten aber auch im Norden und Osten.</p><p>Die Bandbreite reicht von kompakten Ferienplätzen mit Meerblick bis zu modernen Championship-Anlagen auf Tour-Niveau. Wer Golf mit Kultur verbinden möchte, hat mit Palmas Altstadt, den Dörfern der Serra de Tramuntana und der Küche der Insel mehr Programm, als in eine Woche passt.</p>",
+  "courses": [
+    {
+      "name": "Golf Alcanada",
+      "holes": 18,
+      "architect": "Robert Trent Jones Jr.",
+      "location": "Alcúdia, Nordosten",
+      "text": "Auf vielen Bahnen Blick auf die Bucht von Alcúdia und den Leuchtturm auf der vorgelagerten Insel – Mallorcas schönster Küstenplatz."
+    },
+    {
+      "name": "Golf Son Gual",
+      "holes": 18,
+      "architect": "Thomas Himmel",
+      "location": "bei Palma",
+      "text": "Großzügig modellierter Championship-Platz, seit der Eröffnung 2007 einer der bestgepflegten Plätze Spaniens."
+    },
+    {
+      "name": "Golf Son Muntaner (Arabella)",
+      "holes": 18,
+      "location": "Palma, Son Vida",
+      "text": "Bewaldetes Hügelgelände über Palma, Teil des Arabella-Golfangebots mit Son Vida und Son Quint."
+    },
+    {
+      "name": "Pula Golf",
+      "holes": 18,
+      "location": "Son Servera, Osten",
+      "text": "Hügeliger Platz im Osten der Insel, mehrfach Gastgeber von Turnieren der Profitour."
+    }
+  ],
+  "sections": [
+    {
+      "title": "Wann lohnt sich Mallorca?",
+      "html": "<p>Golf geht auf Mallorca fast das ganze Jahr. Am angenehmsten sind März bis Mai, wenn Mandelblüte und Frühjahr die Insel grün machen, und der Herbst von Ende September bis November. Im Januar und Februar ist es tagsüber mild, die Abende sind aber kühl.</p>"
+    },
+    {
+      "title": "Abseits des Platzes",
+      "html": "<p>Palmas Altstadt mit Kathedrale und Markthallen, die Bergdörfer Valldemossa und Deià in der Serra de Tramuntana und die Buchten im Südosten sind die klassischen Ziele für Ruhetage. Wer mit Nichtgolfern reist, wohnt am besten in Palma oder im Südwesten – dort liegen viele Plätze und die meisten Ausflugsziele in kurzer Distanz.</p>"
+    }
+  ],
+  "faq": [
+    [
+      "Wie viele Golfplätze gibt es auf Mallorca?",
+      "Gut zwanzig 18- und 9-Loch-Anlagen. Die Zahl ändert sich gelegentlich durch Umbauten und Schließungen."
+    ],
+    [
+      "Lohnt sich Mallorca für ein langes Wochenende?",
+      "Ja. Mit rund zwei Stunden Flugzeit ab Frankfurt sind drei Runden in einem verlängerten Wochenende gut machbar."
+    ]
+  ],
+  "sources": [
+    {
+      "title": "Illes Balears Tourismus – Golf auf Mallorca",
+      "url": "https://illesbalears.travel/"
+    },
+    {
+      "title": "Golf Son Gual",
+      "url": "https://www.son-gual.com/"
+    }
+  ],
+  "factsCheckedAt": "2026-12-17"
+}

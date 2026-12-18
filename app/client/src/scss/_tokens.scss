@@ -1,0 +1,128 @@
+// Brand tokens – Hole in One (new logo 2026-12-17)
+// WCAG AA (checked): white on forest #0E3B2E 12.5:1 · cream on forest 11.3:1 · white on fairway #1E6A4B 6.5:1 ·
+// fairway on cream 5.9:1 · gold #C9A55C on forest 5.4:1 (and forest on gold) · gold-light #D9BC7E on forest 6.8:1 ·
+// gold-ink #7D5F1F on sand 4.75:1, cream 5.4:1, white 6.0:1 · ink on cream 15.1:1 · n600 #55625C on cream 5.8:1, on sand 5.1:1.
+// Logo gold #B8914A is decoration only.
+
+$forest: #0e3b2e;
+$forest-deep: #0a2e23;     // footer
+$forest-2: #164b3b;        // raised surfaces on forest
+$fairway: #1e6a4b;         // buttons, links
+$fairway-dark: #175a3f;    // hover
+$gold: #c9a55c;
+$gold-light: #d9bc7e;
+$gold-ink: #7d5f1f;     // sand 4.75:1, cream 5.4:1, white 5.95:1
+$cream: #f7f3ea;
+$sand: #ede5d3;
+$sand-dark: #d7cdb6;
+$line: #e5dcc7;
+$ink: #14201b;
+$muted: #55625c;
+$cream-muted: #e6e0d2;     // body text on forest (13.1:1)
+
+$gray-100: $cream;
+$gray-200: $sand;
+$gray-300: $line;
+$gray-400: #c8bfa9;
+$gray-500: #8d978f;
+$gray-600: $muted;
+$gray-700: #3d4944;
+$gray-800: #26332d;
+$gray-900: $ink;
+
+// Bootstrap overrides (before bootstrap/variables)
+$white: #fff;
+$black: #000;
+$primary: $fairway;
+$secondary: $gold-ink;
+$dark: $forest;
+$light: $sand;
+$body-color: $ink;
+$body-bg: $cream;
+$link-color: $fairway;
+$link-hover-color: $forest;
+$link-decoration: underline;
+$link-underline-offset: .18em;
+$color-contrast-light: $white;
+$color-contrast-dark: $ink;
+$min-contrast-ratio: 4.5;
+
+$custom-colors: (
+    'gold': $gold,
+    'sand': $sand,
+);
+
+$font-family-sans-serif: 'Inter Variable', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif;
+$headings-font-family: 'Fraunces', Georgia, 'Times New Roman', serif;
+$headings-font-weight: 600;
+$headings-line-height: 1.1;
+$headings-color: $ink;
+$font-size-base: 1.0625rem; // 17px
+$line-height-base: 1.65;
+$lead-font-size: 1.1875rem;
+$lead-font-weight: 400;
+
+$h1-font-size: 4rem;
+$h2-font-size: 2.75rem;
+$h3-font-size: 1.5rem;
+$h4-font-size: 1.25rem;
+$h5-font-size: 1.125rem;
+$h6-font-size: 1.0625rem;
+$enable-rfs: true;
+
+$spacer: 1rem;
+$spacers: (
+    0: 0,
+    1: $spacer * .25,
+    2: $spacer * .5,
+    3: $spacer,
+    4: $spacer * 1.5,
+    5: $spacer * 3,
+    6: $spacer * 4.5,
+    7: $spacer * 5.5,
+    8: $spacer * 7,
+);
+
+$grid-gutter-width: 1.5rem;
+$container-max-widths: (
+    sm: 540px,
+    md: 720px,
+    lg: 960px,
+    xl: 1140px,
+    xxl: 1320px,
+);
+
+$border-radius: .625rem;     // 10px inputs
+$border-radius-sm: .375rem;
+$border-radius-lg: 1rem;     // 16px cards
+$border-radius-xl: 1.5rem;
+$border-radius-pill: 50rem;
+$border-color: $line;
+$enable-shadows: false;
+$enable-negative-margins: true;
+
+$btn-padding-y: .75rem;
+$btn-padding-x: 1.5rem;
+$btn-font-weight: 600;
+$btn-border-radius: $border-radius-pill;
+$btn-border-radius-sm: $border-radius-pill;
+$btn-border-radius-lg: $border-radius-pill;
+$btn-border-width: 1.5px;
+$input-btn-font-size: 1rem;
+$input-padding-y: .75rem;
+$input-padding-x: 1rem;
+$input-bg: $white;
+$input-border-color: #8d978f;   // 3.1:1 on white (UI component)
+$input-border-radius: $border-radius;
+$input-focus-border-color: $fairway;
+$focus-ring-color: rgba($gold, .6);
+$focus-ring-width: .25rem;
+$form-label-font-weight: 600;
+
+$breadcrumb-divider: quote('/');
+$breadcrumb-margin-bottom: 0;
+
+$navbar-nav-link-padding-x: .25rem;
+$offcanvas-horizontal-width: 340px;
+$offcanvas-bg-color: $forest;
+$offcanvas-color: $cream;

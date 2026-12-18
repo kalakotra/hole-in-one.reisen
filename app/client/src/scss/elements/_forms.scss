@@ -1,0 +1,187 @@
+// Form block (ElementForm + ElementFormExtension): head + contact cards left, form card right.
+.form-section {
+    &__title { margin-bottom: 1rem; }
+    &__intro { margin-bottom: 2rem; color: $gray-600; font-size: 1.125rem; }
+}
+
+.form-card {
+    padding: 1.5rem;
+    background: $white;
+    border: 1px solid $gray-200;
+    border-radius: $border-radius-lg;
+
+    @include media-breakpoint-up(md) { padding: 2.5rem; }
+}
+
+.contact-cards {
+    display: grid;
+    gap: .75rem;
+    margin: 0;
+}
+
+.contact-card {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    padding: 1.125rem 1.25rem;
+    background: $white;
+    border: 1px solid $gray-200;
+    border-radius: $border-radius-lg;
+    color: $ink;
+    text-decoration: none;
+
+    @at-root a#{&}:hover { border-color: $fairway; color: $ink; }
+
+    &__icon {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        width: 2.75rem;
+        height: 2.75rem;
+        flex: none;
+        border-radius: $border-radius-lg;
+        background: $gray-100;
+        color: $fairway;
+
+        .icon { width: 1.25rem; height: 1.25rem; }
+    }
+
+    &__label { display: block; font-size: .875rem; color: $gray-600; }
+    &__value { display: block; font-weight: 600; line-height: 1.35; }
+}
+
+// silverstripe/userforms in Bootstrap look – markup stays the module's.
+
+.userform {
+    .userform-fields { display: block; }
+
+    .form-step {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr);
+        gap: 1.25rem;
+
+        @include media-breakpoint-up(md) {
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            column-gap: 1.25rem;
+        }
+    }
+
+    .field {
+        grid-column: 1 / -1;
+        margin: 0;
+        padding: 0;
+        border: 0;
+        min-width: 0;
+
+        &.field--half {
+            @include media-breakpoint-up(md) { grid-column: span 1; }
+        }
+    }
+
+    label.left,
+    legend.left {
+        @extend .form-label;
+        float: none;
+        width: auto;
+        padding: 0;
+        font-size: 1rem;
+    }
+
+    input.text,
+    input[type='email'],
+    input[type='tel'],
+    input[type='file'],
+    textarea,
+    select {
+        @extend .form-control;
+    }
+
+    select { @extend .form-select; }
+
+    .checkbox input,
+    .optionset input,
+    .checkboxset input {
+        @extend .form-check-input;
+        width: 1.5rem;   // 24 px target (WCAG 2.5.8)
+        height: 1.5rem;
+        margin-top: 0;
+        margin-right: .625rem;
+        flex: none;
+    }
+
+    .optionset .middleColumn,
+    .checkboxset .middleColumn {
+        display: flex;
+        flex-wrap: wrap;
+        gap: .25rem 1.5rem;
+
+        > div { display: flex; align-items: center; min-height: 44px; }
+    }
+
+    .checkbox .middleColumn {
+        display: flex;
+        align-items: flex-start;
+
+        label { font-weight: 400; font-size: 1rem; color: $gray-700; }
+    }
+
+    .right-title {
+        display: block;
+        margin-top: .375rem;
+        font-size: .9375rem;
+        color: $gray-600;
+    }
+
+    .message,
+    span.message.required,
+    label.error,
+    span.error {
+        display: block;
+        margin-top: .375rem;
+        font-size: .9375rem;
+        font-weight: 600;
+        color: #b02a37;
+    }
+
+    p.message:not(:empty) {
+        padding: .875rem 1rem;
+        border-radius: $border-radius;
+        background: #fbeaec;
+    }
+
+    .requiredField label.left::after,
+    .requiredField legend.left::after { content: ' *'; color: #b02a37; }
+
+    .btn-toolbar {
+        margin-top: 1.75rem;
+
+        input[type='submit'],
+        button[type='submit'] {
+            @extend .btn;
+            @extend .btn-primary;
+        }
+    }
+}
+
+.form-element__complete {
+    padding: 1.5rem;
+    background: $gray-100;
+    border-radius: $border-radius-lg;
+}
+
+// Form block on a dark section
+[data-bs-theme='dark'] .form-section__intro { color: $gray-300; }
+[data-bs-theme='dark'] .contact-card,
+[data-bs-theme='dark'] .form-card { color: $ink; }
+
+.contact-cards li {
+    display: flex;
+    flex-direction: column;
+    padding: 1rem 1.25rem;
+    border-radius: $border-radius-lg;
+    background: $white;
+}
+
+.contact-cards__label { font-size: .8125rem; font-weight: 600; color: $muted; }
+
+.form-section .contact-cards { margin-top: 1.5rem; }

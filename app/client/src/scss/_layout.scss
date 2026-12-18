@@ -1,0 +1,163 @@
+// Header, footer, page header, breadcrumbs, page sub-navigation
+.site-header {
+    position: relative;
+    z-index: 1030;
+    background: $forest;
+    color: $cream;
+
+    .navbar { padding: 1rem 0; }
+
+    &__logo { display: block; width: 217px; height: auto; }
+
+    .navbar-nav .nav-link {
+        padding-block: .75rem;
+        color: $cream;
+        font-weight: 500;
+        border-bottom: 2px solid transparent;
+
+        &:hover { color: $gold-light; }
+
+        &.active, &[aria-current] {
+            color: $gold-light;
+            border-bottom-color: $gold-light;
+        }
+    }
+
+    &__actions {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 1rem 1.5rem;
+    }
+
+    &__secondary {
+        color: $gold-light;
+        font-weight: 500;
+        text-decoration: none;
+
+        &:hover, &[aria-current] { color: $white; text-decoration: underline; }
+    }
+
+    .offcanvas {
+        .offcanvas-header { border-bottom: 1px solid $forest-2; }
+        .btn-close { filter: invert(1) grayscale(1) brightness(2); }
+    }
+
+    @include media-breakpoint-down(lg) {
+        &__logo { width: 168px; }
+
+        .navbar-nav .nav-link { font-size: 1.25rem; border-bottom: 1px solid $forest-2; }
+        .navbar-nav .nav-link.active, .navbar-nav .nav-link[aria-current] { border-bottom-color: $forest-2; }
+    }
+}
+
+.site-footer {
+    padding: 4.5rem 0 2rem;
+    background: $forest-deep;
+    color: $cream-muted;
+    font-size: .9375rem;
+
+    a { color: $cream-muted; }
+    a:hover { color: $white; }
+
+    &__logo { width: 217px; height: auto; }
+
+    &__title {
+        margin-bottom: 1rem;
+        font-family: $font-family-sans-serif;
+        font-size: .9375rem;
+        font-weight: 600;
+        color: $gold-light;
+
+        a { color: inherit; text-decoration: none; }
+    }
+
+    &__links li + li { margin-top: .35rem; }
+
+    &__links a { display: inline-block; padding: .2rem 0; }
+
+    &__bottom {
+        margin-top: 3rem;
+        padding-top: 1.5rem;
+        border-top: 1px solid #275142;
+        font-size: .875rem;
+
+        a { display: inline-block; padding: .25rem 0; }
+    }
+}
+
+.btn-link-footer {
+    padding: .25rem 0;
+    border: 0;
+    background: none;
+    color: $cream-muted;
+    text-decoration: underline;
+
+    &:hover { color: $white; }
+}
+
+.page-header {
+    padding: 2.5rem 0 3.5rem;
+    background: $forest;
+    color: $cream;
+
+    &__title { margin: 0; color: $cream; font-size: clamp(2.5rem, 1.6rem + 3vw, 3.75rem); }
+    &__lead { max-width: 44rem; margin: 1rem 0 0; color: $cream-muted; }
+}
+
+.breadcrumbs {
+    margin-bottom: 1.5rem;
+    font-size: .875rem;
+
+    .breadcrumb-item, .breadcrumb-item::before { color: $muted; }
+    a { color: $ink; }
+
+    [data-bs-theme='dark'] & {
+        .breadcrumb-item, .breadcrumb-item::before, .breadcrumb-item.active { color: $cream-muted; }
+        a { color: $cream-muted; }
+    }
+}
+
+.page-text { padding-block: 3.5rem 5rem; }
+.container-narrow { max-width: 820px; }
+
+.page-nav {
+    position: sticky;
+    top: 0;
+    z-index: 1020;
+    background: $cream;
+    border-bottom: 1px solid $line;
+
+    &__list {
+        display: flex;
+        gap: 2rem;
+        margin: 0;
+        overflow-x: auto;
+        scrollbar-width: none;
+        white-space: nowrap;
+    }
+
+    a {
+        display: block;
+        padding: .9rem 0;
+        color: $muted;
+        font-size: .9375rem;
+        font-weight: 500;
+        text-decoration: none;
+        border-bottom: 2px solid transparent;
+
+        &:hover { color: $forest; }
+
+        &.is-active, &[aria-current] {
+            color: $forest;
+            border-bottom-color: $fairway;
+        }
+    }
+}
+
+.related { padding-block: 4.5rem; }
+
+.related .section-title { margin-bottom: 2rem; }
+
+// Touch targets ≥ 24 px (WCAG 2.5.8) for standalone links
+.site-footer__title a, .dest-teaser a, .back-link a, .toc__list a { display: inline-block; padding-block: .2rem; min-height: 24px; }

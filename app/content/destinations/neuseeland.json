@@ -1,0 +1,99 @@
+{
+  "type": "destination",
+  "slug": "neuseeland",
+  "title": "Neuseeland",
+  "country": "Neuseeland",
+  "region": "oceania",
+  "sort": 14,
+  "metaTitle": "Golfreise Neuseeland: Cape Kidnappers & Kauri Cliffs",
+  "metaDescription": "Golfreise nach Neuseeland: Cape Kidnappers, Kauri Cliffs und Jack's Point bei Queenstown, beste Reisezeit im europäischen Winter und Tipps für die Rundreise.",
+  "teaser": "Klippenplätze über dem Pazifik, Berge um Queenstown und Sommer, wenn bei uns Winter ist – Neuseeland ist die Golfreise ans Ende der Welt.",
+  "facts": {
+    "bestTime": "Nov – Mär",
+    "flight": "ab ca. 24 Std. mit Umstieg",
+    "climate": "Sommer tagsüber 20 – 26 °C",
+    "character": "Klippen, Berge, Seen"
+  },
+  "months": {
+    "ideal": [
+      12,
+      1,
+      2,
+      3
+    ],
+    "good": [
+      11,
+      4
+    ],
+    "hot": [],
+    "rainy": [],
+    "cool": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "closed": []
+  },
+  "intro": "<p>Neuseeland ist weit – aber wer einmal da ist, findet einige der spektakulärsten Plätze der Welt. Auf der Nordinsel liegen zwei Anlagen auf Klippen hoch über dem Pazifik, auf der Südinsel bei Queenstown Plätze zwischen schneebedeckten Gipfeln und Bergseen.</p><p>Eine Golfreise lässt sich gut mit einer Rundreise verbinden: Weinregionen, Fjorde, Gletscher. Die beste Zeit ist der neuseeländische Sommer von Dezember bis März.</p>",
+  "courses": [
+    {
+      "name": "Cape Kidnappers",
+      "holes": 18,
+      "architect": "Tom Doak",
+      "location": "Hawke's Bay, Nordinsel",
+      "text": "2004 eröffnet; mehrere Löcher laufen auf schmalen Landzungen, die fast senkrecht zum Meer abfallen."
+    },
+    {
+      "name": "Kauri Cliffs",
+      "holes": 18,
+      "architect": "David Harman",
+      "location": "Matauri Bay, Northland",
+      "text": "Seit 2000 an der Nordostküste; 15 Löcher mit Blick auf den Pazifik, sechs entlang der Klippen.",
+      "website": "https://www.kauricliffs.com/"
+    },
+    {
+      "name": "Jack's Point",
+      "holes": 18,
+      "architect": "John Darby",
+      "location": "Queenstown, Südinsel",
+      "text": "2008 eröffnet, zwischen dem Lake Wakatipu und der Bergkette der Remarkables.",
+      "website": "https://www.jackspoint.com/"
+    },
+    {
+      "name": "Millbrook Resort",
+      "holes": 36,
+      "location": "Arrowtown bei Queenstown",
+      "text": "Zwei Plätze im Tal unter den Bergen, Gastgeber der New Zealand Open."
+    }
+  ],
+  "sections": [
+    {
+      "title": "Anreise",
+      "html": "<p>Die schnellsten Verbindungen führen über Singapur, Dubai oder die Golfstaaten nach Auckland. Für Queenstown gibt es Inlandsflüge ab Auckland. Mindestens zwei Wochen einplanen – die Anreise lohnt sich nicht für weniger.</p>"
+    }
+  ],
+  "faq": [
+    [
+      "Wie lange dauert der Flug nach Neuseeland?",
+      "Mit einem Umstieg ab etwa 24 Stunden reiner Reisezeit, je nach Verbindung mehr."
+    ],
+    [
+      "Sind Cape Kidnappers und Kauri Cliffs öffentlich?",
+      "Beide gehören zu Luxuslodges, nehmen aber auch Gäste auf, die nicht dort übernachten. Startzeiten frühzeitig anfragen."
+    ]
+  ],
+  "sources": [
+    {
+      "title": "100% Pure New Zealand – Golf",
+      "url": "https://www.newzealand.com/"
+    },
+    {
+      "title": "Kauri Cliffs",
+      "url": "https://www.kauricliffs.com/"
+    }
+  ],
+  "factsCheckedAt": "2026-12-17"
+}

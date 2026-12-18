@@ -1,0 +1,113 @@
+{
+  "type": "destination",
+  "slug": "algarve",
+  "title": "Algarve",
+  "country": "Portugal",
+  "region": "europe",
+  "sort": 1,
+  "featured": true,
+  "metaTitle": "Golfurlaub Algarve: die besten Plätze & Reisezeit",
+  "metaDescription": "Golfurlaub an der Algarve: die besten Golfplätze zwischen Lagos und Vilamoura, beste Reisezeit, Anreise nach Faro und Tipps für eine Woche Golf in Portugal.",
+  "teaser": "Klippenlöcher am Atlantik, Pinienwälder und mildes Winterklima – Europas verlässlichstes Golfziel für Frühjahr, Herbst und Winter.",
+  "facts": {
+    "bestTime": "Feb – Mai, Sep – Nov",
+    "flight": "ca. 3 Std. ab Frankfurt nach Faro",
+    "climate": "Winter tagsüber meist 15 – 18 °C",
+    "character": "Klippen, Pinien, Parkland"
+  },
+  "months": {
+    "ideal": [
+      2,
+      3,
+      4,
+      5,
+      9,
+      10,
+      11
+    ],
+    "good": [
+      1,
+      12
+    ],
+    "hot": [
+      6,
+      7,
+      8
+    ],
+    "rainy": [],
+    "cool": [],
+    "closed": []
+  },
+  "intro": "<p>Die Algarve ist für viele deutsche Golfer der Einstieg in den Golfurlaub – und für viele bleibt sie der Favorit. Auf rund 150 Kilometern Südküste liegen Dutzende Plätze so dicht beieinander, dass man in einer Woche fünf verschiedene spielen kann, ohne länger als eine halbe Stunde im Auto zu sitzen.</p><p>Das Herz der Golfregion ist das „Goldene Dreieck“ zwischen Vilamoura, Vale do Lobo und Quinta do Lago: Pinienwald, Seen, gepflegte Resortplätze. Wer spektakuläre Küstenlöcher sucht, fährt nach Westen Richtung Portimão und Lagos; wer Ruhe und große Championship-Plätze mag, findet im Osten bei Tavira und Vila Nova de Cacela weitläufige Anlagen mit Blick auf das Hinterland.</p><p>Der größte Vorteil ist das Klima: Auch im Januar sind zweistellige Temperaturen die Regel, Frost kommt praktisch nicht vor. Die Hochsaison der Golfer liegt deshalb im Frühjahr und Herbst – nicht im Sommer.</p>",
+  "courses": [
+    {
+      "name": "Monte Rei – North Course",
+      "holes": 18,
+      "architect": "Jack Nicklaus",
+      "location": "Vila Nova de Cacela, Ost-Algarve",
+      "text": "Großzügiger Championship-Platz im Hinterland mit viel Wasser und makellosem Pflegezustand – für viele der beste Platz Portugals."
+    },
+    {
+      "name": "Quinta do Lago – South Course",
+      "holes": 18,
+      "architect": "William Mitchell",
+      "location": "Almancil",
+      "text": "Klassiker zwischen Pinien und Seen am Rand des Naturparks Ria Formosa, mehrfach Austragungsort der Portugal Open."
+    },
+    {
+      "name": "Vale do Lobo – Royal Course",
+      "holes": 18,
+      "location": "Almancil",
+      "text": "Bekannt für sein Par 3 über die roten Sandsteinklippen – eines der meistfotografierten Löcher Europas."
+    },
+    {
+      "name": "Onyria Palmares",
+      "holes": 27,
+      "architect": "Robert Trent Jones Jr.",
+      "location": "Lagos",
+      "text": "Drei Neun-Loch-Schleifen zwischen Dünen, Mandelbäumen und der Bucht von Lagos."
+    },
+    {
+      "name": "Penina – Championship Course",
+      "holes": 18,
+      "architect": "Henry Cotton",
+      "location": "Portimão",
+      "text": "Der erste Golfplatz der Algarve, angelegt auf ehemaligen Reisfeldern – flach, lang und überraschend anspruchsvoll."
+    }
+  ],
+  "sections": [
+    {
+      "title": "Wo übernachten?",
+      "html": "<p>Für eine reine Golfwoche ist das Zentrum um Vilamoura und Almancil die praktischste Basis: Von hier sind die meisten Spitzenplätze in 10 bis 30 Minuten erreichbar. Mehrere Resorts haben eigene Plätze und vergeben Startzeiten für Hotelgäste bevorzugt.</p><p>Wer Golf mit Strand, Altstadt und Restaurants verbinden möchte, wohnt in Lagos oder Tavira und nimmt etwas längere Wege in Kauf.</p>"
+    },
+    {
+      "title": "Tipps für die Planung",
+      "html": "<ul><li>Startzeiten für Frühjahr und Oktober früh buchen – die beliebten Plätze sind dann oft Wochen im Voraus ausgebucht.</li><li>Ein Mietwagen ist für Platzwechsel die flexibelste Lösung, viele Hotels bieten aber auch Shuttles.</li><li>Einige Plätze verlangen einen Handicap-Nachweis; den DGV-Ausweis oder die App-Ansicht dabeihaben.</li></ul>"
+    }
+  ],
+  "faq": [
+    [
+      "Brauche ich an der Algarve einen Mietwagen?",
+      "Für Platzwechsel ist ein Mietwagen am bequemsten. Die Wege zwischen den Anlagen sind kurz, viele Resorts bieten aber auch Shuttles an."
+    ],
+    [
+      "Wann ist die beste Reisezeit zum Golfen?",
+      "Februar bis Mai und September bis November. Im Hochsommer ist es auf vielen Plätzen am Mittag zu heiß, im Winter kann es nachts kühl werden, tagsüber ist Golf aber fast immer möglich."
+    ],
+    [
+      "Gibt es Handicap-Grenzen?",
+      "Einzelne Championship-Plätze verlangen eine Höchstvorgabe, meist um Hcp 28 für Herren und 36 für Damen. Die aktuellen Regeln stehen auf der Website des jeweiligen Platzes."
+    ]
+  ],
+  "sources": [
+    {
+      "title": "Visit Algarve – Golf",
+      "url": "https://www.visitalgarve.pt/"
+    },
+    {
+      "title": "Monte Rei North Course (Planet Golf)",
+      "url": "https://www.planetgolf.com/courses/portugal/monte-rei-golf-and-country-club/north-course"
+    }
+  ],
+  "factsCheckedAt": "2026-12-17"
+}

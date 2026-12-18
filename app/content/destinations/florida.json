@@ -1,0 +1,107 @@
+{
+  "type": "destination",
+  "slug": "florida",
+  "title": "Florida",
+  "country": "USA",
+  "region": "americas",
+  "sort": 12,
+  "metaTitle": "Golfurlaub Florida: TPC Sawgrass, Streamsong & mehr",
+  "metaDescription": "Golfurlaub in Florida: TPC Sawgrass, Streamsong und Top-Plätze zwischen Jacksonville und Palm Beach, beste Reisezeit im Winter und Tipps für die Golfreise.",
+  "teaser": "Über tausend Plätze, die Insel-Grüns von Sawgrass und Wintersonne – Florida ist das Golfland der USA schlechthin.",
+  "facts": {
+    "bestTime": "Nov – Apr",
+    "flight": "ca. 10 Std. ab Frankfurt nach Miami oder Orlando",
+    "climate": "Winter tagsüber 22 – 26 °C",
+    "character": "Wasser, Palmen, Sandhügel"
+  },
+  "months": {
+    "ideal": [
+      11,
+      12,
+      1,
+      2,
+      3,
+      4
+    ],
+    "good": [
+      5,
+      10
+    ],
+    "hot": [
+      6,
+      7,
+      8,
+      9
+    ],
+    "rainy": [],
+    "cool": [],
+    "closed": []
+  },
+  "intro": "<p>Florida hat mehr Golfplätze als jeder andere US-Bundesstaat. Im europäischen Winter ist es dort angenehm warm, und die Auswahl reicht von Turnierplätzen der PGA Tour bis zu modernen Anlagen in den Sandhügeln im Landesinneren.</p><p>Drei Regionen lohnen besonders: der Nordosten um Jacksonville und Ponte Vedra mit TPC Sawgrass, Zentralflorida um Orlando mit Bay Hill und Streamsong – und die Ostküste um Palm Beach.</p>",
+  "courses": [
+    {
+      "name": "TPC Sawgrass – Stadium Course",
+      "holes": 18,
+      "architect": "Pete Dye",
+      "location": "Ponte Vedra Beach",
+      "text": "Heimat der Players Championship; das Inselgrün der 17 ist das bekannteste Par 3 des Profigolfs."
+    },
+    {
+      "name": "Streamsong Red",
+      "holes": 18,
+      "architect": "Bill Coore, Ben Crenshaw",
+      "location": "Bowling Green, Zentralflorida",
+      "text": "In einer ehemaligen Phosphatmine mit hohen Sanddünen – Golf, wie man es in Florida nicht erwartet."
+    },
+    {
+      "name": "Streamsong Blue",
+      "holes": 18,
+      "architect": "Tom Doak",
+      "location": "Bowling Green, Zentralflorida",
+      "text": "Der Schwesterplatz von Red, auf demselben Gelände, mit dramatischeren Grüns."
+    },
+    {
+      "name": "Arnold Palmer's Bay Hill Club",
+      "holes": 18,
+      "location": "Orlando",
+      "text": "Austragungsort des Arnold Palmer Invitational; Übernachtung in der Lodge öffnet den Zugang."
+    },
+    {
+      "name": "PGA National – Champion Course",
+      "holes": 18,
+      "location": "Palm Beach Gardens",
+      "text": "Bekannt für „The Bear Trap“, die Löcher 15 bis 17 mit viel Wasser."
+    }
+  ],
+  "sections": [
+    {
+      "title": "Mit dem Auto unterwegs",
+      "html": "<p>Die Entfernungen sind groß: Von Orlando nach Ponte Vedra sind es gut zwei Stunden, nach Palm Beach drei. Eine Golfreise plant man am besten in zwei Standorten mit jeweils drei bis vier Nächten.</p>"
+    },
+    {
+      "title": "Abseits des Platzes",
+      "html": "<p>Orlando mit seinen Freizeitparks, die historische Altstadt von St. Augustine nahe Ponte Vedra, die Strände der Atlantikküste und die Everglades im Süden: Florida bietet für Familien und Nichtgolfer viel Programm.</p>"
+    }
+  ],
+  "faq": [
+    [
+      "Kann man auf TPC Sawgrass als Gast spielen?",
+      "Ja, der Stadium Course ist öffentlich buchbar. Gäste der resorteigenen Hotels haben Vorteile bei der Buchung."
+    ],
+    [
+      "Wann ist Hurrikansaison?",
+      "Offiziell von Juni bis November. Golfreisen liegen meist von November bis April und damit außerhalb der Hauptsaison."
+    ]
+  ],
+  "sources": [
+    {
+      "title": "Visit Florida – Golf",
+      "url": "https://www.visitflorida.com/"
+    },
+    {
+      "title": "TPC Sawgrass",
+      "url": "https://tpc.com/sawgrass/"
+    }
+  ],
+  "factsCheckedAt": "2026-12-17"
+}

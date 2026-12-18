@@ -1,0 +1,98 @@
+// Generic blocks: text-media, feature grid, FAQ, CTA box
+.element { position: relative; }
+
+.text-media {
+    &__image { width: 100%; height: auto; border-radius: $border-radius-xl; }
+    &__content { margin-top: 1.25rem; font-size: 1.0625rem; }
+}
+
+.feature-grid {
+    &__item { height: 100%; }
+
+    &--cards &__item {
+        padding: 1.75rem;
+        border-radius: $border-radius-lg;
+        background: $white;
+    }
+
+    &--steps &__item {
+        padding-top: 1.5rem;
+        border-top: 2px solid $gold;
+    }
+
+    &__number {
+        display: block;
+        margin-bottom: .75rem;
+        font-family: $headings-font-family;
+        font-size: 2.25rem;
+        line-height: 1;
+        color: $gold-ink;
+    }
+
+    &--checklist &__item { position: relative; padding-left: 2.25rem; }
+
+    &__check {
+        position: absolute;
+        left: 0;
+        top: .15rem;
+        width: 1.5rem;
+        height: 1.5rem;
+        color: $fairway;
+    }
+
+    &__image { width: 100%; height: auto; margin-bottom: 1rem; border-radius: $border-radius; }
+    &__title { margin-bottom: .5rem; font-size: 1.375rem; }
+    &__text { margin-bottom: 0; color: $muted; }
+    &__link { display: inline-flex; align-items: center; gap: .35rem; margin-top: 1rem; font-weight: 600; }
+
+    .bg-sand &--cards &__item { background: $cream; }
+}
+
+.faq {
+    &__items { display: flex; flex-direction: column; gap: .75rem; }
+
+    &__item {
+        border-radius: $border-radius-lg;
+        background: $white;
+
+        &[open] .faq__toggle { transform: rotate(45deg); }
+    }
+
+    &__question {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 1rem;
+        min-height: 56px;
+        padding: 1rem 1.5rem;
+        font-weight: 600;
+        cursor: pointer;
+        list-style: none;
+
+        &::-webkit-details-marker { display: none; }
+    }
+
+    &__toggle { color: $fairway; transition: transform .2s; }
+    &__answer { padding: 0 1.5rem 1.25rem; color: $gray-700; }
+}
+
+.cta-box {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 2rem 2.5rem;
+    padding: clamp(2rem, 1rem + 4vw, 3.5rem) clamp(1.5rem, .5rem + 4vw, 4rem);
+    border-radius: 1.75rem;
+    background: $forest;
+    color: $cream;
+
+    &__body { max-width: 42rem; }
+    &__title { margin: 0; color: $cream; font-size: clamp(1.75rem, 1.3rem + 1.4vw, 2.5rem); }
+    &__text { margin: .75rem 0 0; color: $cream-muted; }
+    &__actions { margin: 0; }
+}
+
+.section--image { color: $white; }
+.section__bg { position: absolute; inset: 0; z-index: 0; img { width: 100%; height: 100%; object-fit: cover; } }
+.section--image > .container, .section--image > .container-fluid { position: relative; z-index: 1; }

@@ -1,0 +1,44 @@
+// Ad placements. The box reserves the placement size (no layout shift) and scales down on narrow screens.
+.ad {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: .4rem;
+    margin-inline: auto;
+
+    &__label {
+        margin: 0;
+        font-size: .6875rem;
+        font-weight: 600;
+        letter-spacing: .12em;
+        text-transform: uppercase;
+        color: $muted;
+    }
+
+    &__box {
+        display: block;
+        width: min(100%, var(--ad-mw));
+        max-width: 100%;
+        overflow: hidden;
+        border-radius: .5rem;
+        background: $sand;
+
+        @include media-breakpoint-up(md) {
+            width: min(100%, var(--ad-w));
+        }
+
+        img { display: block; width: 100%; height: 100%; object-fit: cover; }
+    }
+
+    &__box--adsense { background: transparent; }
+}
+
+// aspect-ratio needs unitless numbers: set them per placement.
+.ad--leaderboard .ad__box { aspect-ratio: 320 / 100; @include media-breakpoint-up(md) { aspect-ratio: 970 / 90; } }
+.ad--incontent .ad__box { aspect-ratio: 300 / 250; @include media-breakpoint-up(md) { aspect-ratio: 728 / 90; } }
+.ad--sidebar .ad__box { aspect-ratio: 300 / 250; @include media-breakpoint-up(md) { aspect-ratio: 300 / 600; } }
+.ad--rectangle .ad__box { aspect-ratio: 300 / 250; }
+
+.element--adslot { padding-block: 2rem; }
+.dest-main > .ad { margin-block: 0; }
+.article__content + .ad, .ad + .article__content { margin-top: 2.5rem; }

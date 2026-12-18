@@ -1,0 +1,82 @@
+// Magazine: overview and article
+.magazine {
+    padding-block: 2.5rem 5rem;
+
+    .filter-bar__regions { margin-bottom: 2.5rem; }
+    &__intro { max-width: 46rem; margin-bottom: 2.5rem; }
+}
+
+.pagination-nav { display: flex; justify-content: space-between; gap: 1rem; margin-top: 3rem; }
+
+.article {
+    &__header { padding-block: 2.5rem 2rem; }
+    &__title { margin: 0; font-size: clamp(2.25rem, 1.4rem + 2.8vw, 3.5rem); line-height: 1.06; }
+
+    &__lead {
+        margin-top: 1.25rem;
+        font-size: 1.25rem;
+        color: $gray-700;
+
+        p { margin: 0; }
+    }
+
+    &__meta { margin: 1.25rem 0 0; font-size: .875rem; color: $muted; }
+
+    &__figure {
+        margin-bottom: 0;
+
+        img { width: 100%; height: auto; border-radius: $border-radius-xl; }
+        figcaption { margin-top: .5rem; font-size: .8125rem; color: $muted; }
+    }
+
+    &__body { padding-block: 3rem 5rem; }
+
+    &__content {
+        font-size: 1.125rem;
+        line-height: 1.75;
+
+        h2 { scroll-margin-top: 2rem; }
+    }
+
+    &__content + .ad, .ad + &__content { margin-top: 2.5rem; }
+    &__sticky { position: sticky; top: 2rem; display: flex; flex-direction: column; gap: 2rem; }
+
+    @include media-breakpoint-down(lg) {
+        &__aside { order: -1; }
+        &__aside .ad { display: none; }
+    }
+}
+
+.toc {
+    padding: 1.5rem;
+    border-radius: $border-radius-lg;
+    background: $white;
+
+    &__list { display: flex; flex-direction: column; gap: .5rem; margin: 0; font-size: .9375rem; counter-reset: toc; }
+    &__list li { counter-increment: toc; display: flex; gap: .5rem; }
+    &__list li::before { content: counter(toc) '.'; color: $gold-ink; font-weight: 600; }
+}
+
+.dest-teaser {
+    display: flex;
+    align-items: center;
+    gap: 1.25rem;
+    margin-top: 2.5rem;
+    padding: 1.25rem;
+    border-radius: $border-radius-lg;
+    background: $white;
+
+    &__media {
+        flex: none;
+        width: 6rem;
+        height: 6rem;
+        overflow: hidden;
+        border-radius: .75rem;
+
+        img { width: 100%; height: 100%; object-fit: cover; }
+        .dest-card__placeholder { height: 100%; }
+    }
+
+    &__title { margin: 0 0 .25rem; font-family: $headings-font-family; font-size: 1.375rem; font-weight: 600; line-height: 1.2; }
+    a { font-weight: 600; }
+}

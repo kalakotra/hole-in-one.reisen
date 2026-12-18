@@ -1,0 +1,102 @@
+{
+  "type": "destination",
+  "slug": "mauritius",
+  "title": "Mauritius",
+  "country": "Mauritius",
+  "region": "africa",
+  "sort": 8,
+  "metaTitle": "Golfurlaub Mauritius: Golfplätze, Resorts & Reisezeit",
+  "metaDescription": "Golfurlaub auf Mauritius: La Réserve, Île aux Cerfs und die schönsten Resortplätze am Indischen Ozean, beste Reisezeit, Anreise und Tipps für Golf und Strand.",
+  "teaser": "Lagunen, Zuckerrohrfelder und Plätze direkt am Indischen Ozean – Mauritius verbindet Golf und Strandurlaub wie kaum ein anderes Ziel.",
+  "facts": {
+    "bestTime": "Mai – Dez",
+    "flight": "ab ca. 11 Std., meist mit Umstieg",
+    "climate": "Ganzjährig 24 – 30 °C",
+    "character": "Ozean, Lagunen, Resort"
+  },
+  "months": {
+    "ideal": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "good": [
+      4,
+      12
+    ],
+    "hot": [],
+    "rainy": [
+      1,
+      2,
+      3
+    ],
+    "cool": [],
+    "closed": []
+  },
+  "intro": "<p>Mauritius ist ein Ziel für Golfer, die nicht jeden Tag golfen wollen – und für Partner, die gar nicht golfen. Die Plätze gehören meist zu Luxusresorts, viele Greenfees sind für Hotelgäste inklusive, und zwischen zwei Runden liegt der Strand.</p><p>Die Insel hat ein gutes Dutzend Plätze. Die spektakulärsten liegen an der Ost- und Südküste: auf einer vorgelagerten Insel, auf Klippen über dem Ozean oder in alten Zuckerrohrplantagen.</p>",
+  "courses": [
+    {
+      "name": "Heritage Golf Club – La Réserve",
+      "holes": 18,
+      "architect": "Peter Matkovich, Louis Oosthuizen",
+      "location": "Bel Ombre, Süden",
+      "text": "2023 eröffneter Platz im Links-Stil auf den Hängen über dem Meer, Gastgeber der Mauritius Open; Zugang für Mitglieder und Gäste der Heritage-Resorts."
+    },
+    {
+      "name": "Heritage Golf Club – Le Château",
+      "holes": 18,
+      "architect": "Peter Matkovich",
+      "location": "Bel Ombre, Süden",
+      "text": "Der ältere Heritage-Platz zwischen Seen und Bäumen, für Hotelgäste meist im Zimmerpreis enthalten."
+    },
+    {
+      "name": "Île aux Cerfs Golf Club",
+      "holes": 18,
+      "architect": "Bernhard Langer",
+      "location": "Insel vor der Ostküste",
+      "text": "Auf einer Insel vor der Lagune angelegt, Anreise mit dem Boot; Wasser auf fast jedem Loch."
+    },
+    {
+      "name": "Anahita Golf Course",
+      "holes": 18,
+      "architect": "Ernie Els",
+      "location": "Beau Champ, Osten",
+      "text": "Mehrere Löcher direkt an der Küste mit Blick auf die Île aux Cerfs."
+    }
+  ],
+  "sections": [
+    {
+      "title": "Wann reisen?",
+      "html": "<p>Mauritius liegt auf der Südhalbkugel. Von Mai bis November ist es trockener und etwas kühler – die angenehmste Zeit zum Golfen. Januar bis März ist Regenzeit mit möglicher Zyklon-Gefahr.</p>"
+    },
+    {
+      "title": "Abseits des Platzes",
+      "html": "<p>Katamaranausflüge zu vorgelagerten Inseln, der Nationalpark Black River Gorges, Teeplantagen im Hochland und die Märkte in Port Louis. Viele Resorts organisieren Ausflüge direkt; ein Mietwagen ist auf der Insel mit Linksverkehr möglich, aber nicht nötig.</p>"
+    }
+  ],
+  "faq": [
+    [
+      "Sind Greenfees im Hotelpreis enthalten?",
+      "Bei vielen Golfresorts ja, zumindest für den hauseigenen Platz. Die Bedingungen (Zahl der Runden, Cart, Startzeiten) unterscheiden sich stark – vor der Buchung prüfen."
+    ],
+    [
+      "Gibt es Direktflüge?",
+      "Je nach Saison gibt es Verbindungen ab Frankfurt, sonst mit Umstieg in Paris, Dubai oder Istanbul. Aktuelle Flugpläne bei den Airlines prüfen."
+    ]
+  ],
+  "sources": [
+    {
+      "title": "Mauritius Tourism – Golf",
+      "url": "https://www.mymauritius.travel/"
+    },
+    {
+      "title": "La Réserve eröffnet (Golf Course Architecture)",
+      "url": "https://www.golfcoursearchitecture.net/content/la-r233serve-opens-for-play-at-heritage-ahead-of-mauritius-open"
+    }
+  ],
+  "factsCheckedAt": "2026-12-17"
+}

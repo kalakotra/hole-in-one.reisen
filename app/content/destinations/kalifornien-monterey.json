@@ -1,0 +1,103 @@
+{
+  "type": "destination",
+  "slug": "kalifornien-monterey",
+  "title": "Monterey Peninsula",
+  "menuTitle": "Monterey Peninsula",
+  "country": "USA",
+  "region": "americas",
+  "sort": 11,
+  "metaTitle": "Golfreise Monterey: Pebble Beach & Kaliforniens Küste",
+  "metaDescription": "Golfreise an die Monterey Peninsula in Kalifornien: Pebble Beach, Spyglass Hill und Spanish Bay, beste Reisezeit im Herbst und Tipps zu Startzeiten und Hotels.",
+  "teaser": "Pebble Beach, Spyglass Hill und die Pazifikküste von Carmel – an der Monterey Peninsula liegen einige der berühmtesten Löcher der Golfwelt.",
+  "facts": {
+    "bestTime": "Sep – Okt",
+    "flight": "ca. 11,5 Std. ab Frankfurt nach San Francisco",
+    "climate": "Herbst tagsüber 18 – 22 °C",
+    "character": "Pazifikküste, Zypressen, Dünen"
+  },
+  "months": {
+    "ideal": [
+      9,
+      10
+    ],
+    "good": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      11
+    ],
+    "hot": [],
+    "rainy": [
+      12,
+      1,
+      2
+    ],
+    "cool": [],
+    "closed": []
+  },
+  "intro": "<p>Zwei Autostunden südlich von San Francisco ragt die Monterey Peninsula in den Pazifik. Auf wenigen Quadratkilometern liegen hier Plätze, die jeder Golfer aus dem Fernsehen kennt: Pebble Beach, Austragungsort zahlreicher US Open, und die Küstenlöcher zwischen Carmel und Pacific Grove.</p><p>Die beste Zeit ist der Herbst: Im September und Oktober ist der Morgennebel seltener als im Sommer, und es regnet kaum. Die Greenfees gehören zu den höchsten der Welt – dafür ist die Kulisse einmalig.</p>",
+  "courses": [
+    {
+      "name": "Pebble Beach Golf Links",
+      "holes": 18,
+      "architect": "Jack Neville, Douglas Grant",
+      "location": "Pebble Beach",
+      "text": "Seit 1919 am Carmel Bay; die Löcher 6 bis 10 und das 18. entlang der Klippen gehören zu den bekanntesten der Welt.",
+      "website": "https://www.pebblebeach.com/"
+    },
+    {
+      "name": "Spyglass Hill",
+      "holes": 18,
+      "architect": "Robert Trent Jones Sr.",
+      "location": "Pebble Beach",
+      "text": "Die ersten Löcher in den Dünen am Meer, danach durch Kiefern- und Zypressenwald – einer der schwersten Plätze der Region."
+    },
+    {
+      "name": "The Links at Spanish Bay",
+      "holes": 18,
+      "architect": "Robert Trent Jones Jr., Tom Watson, Frank Tatum",
+      "location": "Pebble Beach",
+      "text": "Links-Stil am Pazifik; zum Sonnenuntergang spielt ein Dudelsackspieler am Clubhaus."
+    },
+    {
+      "name": "Pacific Grove Golf Links",
+      "holes": 18,
+      "location": "Pacific Grove",
+      "text": "Öffentlicher Platz mit Dünen und Leuchtturm – Küstengolf zu einem Bruchteil der Preise von Pebble Beach."
+    }
+  ],
+  "sections": [
+    {
+      "title": "Startzeiten in Pebble Beach",
+      "html": "<p>Gäste der resorteigenen Hotels können Startzeiten für Pebble Beach lange im Voraus buchen; ohne Übernachtung werden kurzfristig nur Restplätze vergeben. Wer Pebble Beach sicher spielen will, bucht deshalb mindestens zwei Nächte im Resort.</p>"
+    },
+    {
+      "title": "Abseits des Platzes",
+      "html": "<p>Der 17-Mile Drive durch Pebble Beach, das Monterey Bay Aquarium, das Künstlerdorf Carmel-by-the-Sea und der Highway 1 nach Big Sur machen die Halbinsel auch für Nichtgolfer zu einem lohnenden Ziel. San Francisco lässt sich als Start oder Abschluss der Reise einplanen.</p>"
+    }
+  ],
+  "faq": [
+    [
+      "Kann man Pebble Beach ohne Hotelübernachtung spielen?",
+      "Ja, aber Startzeiten werden für Nicht-Hotelgäste erst kurzfristig und nur bei Verfügbarkeit vergeben. Mit Übernachtung im Resort lassen sie sich deutlich früher buchen."
+    ],
+    [
+      "Wann ist das Wetter am besten?",
+      "September und Oktober. Im Sommer liegt morgens oft Nebel über der Küste, im Winter regnet es häufiger."
+    ]
+  ],
+  "sources": [
+    {
+      "title": "Pebble Beach Resorts",
+      "url": "https://www.pebblebeach.com/"
+    },
+    {
+      "title": "See Monterey",
+      "url": "https://www.seemonterey.com/"
+    }
+  ],
+  "factsCheckedAt": "2026-12-17"
+}

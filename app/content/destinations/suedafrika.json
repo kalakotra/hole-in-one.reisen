@@ -1,0 +1,99 @@
+{
+  "type": "destination",
+  "slug": "suedafrika",
+  "title": "Südafrika",
+  "menuTitle": "Südafrika",
+  "country": "Südafrika",
+  "region": "africa",
+  "sort": 9,
+  "metaTitle": "Golfreise Südafrika: Garden Route & Kapstadt",
+  "metaDescription": "Golfreise nach Südafrika: Fancourt, Pinnacle Point und die schönsten Plätze an der Garden Route und rund um Kapstadt, beste Reisezeit und Tipps für die Route.",
+  "teaser": "Klippenplätze am Indischen Ozean, Weinberge am Kap und Golf im europäischen Winter – die Garden Route ist eine der schönsten Golfrouten der Welt.",
+  "facts": {
+    "bestTime": "Okt – Apr",
+    "flight": "ca. 11,5 Std. ab Frankfurt nach Kapstadt",
+    "climate": "Sommer tagsüber 22 – 28 °C",
+    "character": "Klippen, Fynbos, Weinland"
+  },
+  "months": {
+    "ideal": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3,
+      4
+    ],
+    "good": [
+      5,
+      9
+    ],
+    "hot": [],
+    "rainy": [
+      6,
+      7,
+      8
+    ],
+    "cool": [],
+    "closed": []
+  },
+  "intro": "<p>Südafrika ist im europäischen Winter Sommer – und kaum Zeitverschiebung. Die klassische Golfreise verbindet Kapstadt mit seinen Weinbergen und die Garden Route zwischen Mossel Bay und Plettenberg Bay, gut fünf Autostunden östlich.</p><p>Entlang der Garden Route liegen einige der spektakulärsten Plätze des Kontinents: auf Klippen über dem Indischen Ozean, zwischen Fynbos-Heide und Bergen. Zwischen den Runden: Weinproben, Walbeobachtung, Safari im Ostkap.</p>",
+  "courses": [
+    {
+      "name": "Fancourt – The Links",
+      "holes": 18,
+      "architect": "Gary Player",
+      "location": "George, Garden Route",
+      "text": "2000 eröffnet, Austragungsort des Presidents Cup 2003. Zugang vor allem für Mitglieder und Hotelgäste – vorab beim Resort klären."
+    },
+    {
+      "name": "Fancourt – Montagu",
+      "holes": 18,
+      "architect": "Gary Player",
+      "location": "George, Garden Route",
+      "text": "Parkland-Platz am Fuß der Outeniqua-Berge, für Hotelgäste zugänglich."
+    },
+    {
+      "name": "Pinnacle Point",
+      "holes": 18,
+      "architect": "Peter Matkovich",
+      "location": "Mossel Bay",
+      "text": "Seit 2006 auf den Klippen über dem Ozean; mehrere Schläge gehen direkt über Schluchten und Brandung."
+    },
+    {
+      "name": "Arabella Golf Club",
+      "holes": 18,
+      "architect": "Peter Matkovich",
+      "location": "Kleinmond, eine Stunde östlich von Kapstadt",
+      "text": "Rund um die größte Lagune des Landes, Fynbos und Berge im Hintergrund."
+    }
+  ],
+  "sections": [
+    {
+      "title": "Route",
+      "html": "<p>Ankunft in Kapstadt, drei Nächte mit Golf in den Winelands, dann über Hermanus (Wale von Juli bis November) nach Mossel Bay und George. Rückflug ab George über Johannesburg oder Kapstadt.</p>"
+    }
+  ],
+  "faq": [
+    [
+      "Wie groß ist die Zeitverschiebung?",
+      "Im europäischen Winter eine Stunde, im Sommer keine. Jetlag spielt praktisch keine Rolle."
+    ],
+    [
+      "Ist ein Mietwagen sinnvoll?",
+      "Ja, für die Garden Route ist ein Mietwagen am flexibelsten. Es herrscht Linksverkehr."
+    ]
+  ],
+  "sources": [
+    {
+      "title": "South African Tourism",
+      "url": "https://www.southafrica.net/"
+    },
+    {
+      "title": "Fancourt",
+      "url": "https://www.fancourt.co.za/"
+    }
+  ],
+  "factsCheckedAt": "2026-12-17"
+}

@@ -1,0 +1,113 @@
+{
+  "type": "destination",
+  "slug": "schottland",
+  "title": "Schottland",
+  "country": "Großbritannien",
+  "region": "europe",
+  "sort": 4,
+  "metaTitle": "Golfreise Schottland: St Andrews, Links & Reisezeit",
+  "metaDescription": "Golfreise nach Schottland: St Andrews, Carnoustie, Royal Dornoch und die schönsten Links, beste Reisezeit von Mai bis September und Tipps zu Startzeiten.",
+  "teaser": "Die Heimat des Golfs: Links an der Nordsee, lange Sommerabende und Plätze, auf denen seit Jahrhunderten gespielt wird.",
+  "facts": {
+    "bestTime": "Mai – Sep",
+    "flight": "ca. 2 Std. ab Frankfurt nach Edinburgh",
+    "climate": "Sommer tagsüber 15 – 20 °C, oft windig",
+    "character": "Links, Dünen, Wind"
+  },
+  "months": {
+    "ideal": [
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "good": [
+      4,
+      10
+    ],
+    "hot": [],
+    "rainy": [],
+    "cool": [
+      1,
+      2,
+      3,
+      11,
+      12
+    ],
+    "closed": []
+  },
+  "intro": "<p>Eine Golfreise nach Schottland ist für viele Golfer die eine Reise, die sie einmal im Leben machen wollen. In St Andrews wird seit dem 15. Jahrhundert Golf gespielt, und entlang der Küsten liegen die Links, auf denen sich das Spiel entwickelt hat: sandiger Boden, Dünen, Topfbunker – und fast immer Wind.</p><p>Die meisten Reisen konzentrieren sich auf zwei Regionen: Fife und Angus mit St Andrews und Carnoustie, eine Stunde nördlich von Edinburgh, und East Lothian östlich der Hauptstadt. Wer mehr Zeit hat, fährt in die Highlands nach Royal Dornoch oder an die Westküste nach Ayrshire.</p><p>Im Sommer ist es bis nach 22 Uhr hell. Eine zweite Runde am Abend ist deshalb keine Seltenheit.</p>",
+  "courses": [
+    {
+      "name": "The Old Course, St Andrews",
+      "holes": 18,
+      "location": "St Andrews, Fife",
+      "text": "Der älteste Golfplatz der Welt und häufigster Austragungsort der Open. Startzeiten über die tägliche Verlosung (Ballot) oder feste Pakete.",
+      "website": "https://www.standrews.com/"
+    },
+    {
+      "name": "Carnoustie – Championship Course",
+      "holes": 18,
+      "location": "Carnoustie, Angus",
+      "text": "Gilt als schwerster Open-Platz der Rotation; die letzten drei Löcher mit dem Barry Burn sind legendär.",
+      "website": "https://www.carnoustiegolflinks.com/"
+    },
+    {
+      "name": "Kingsbarns Golf Links",
+      "holes": 18,
+      "architect": "Kyle Phillips",
+      "location": "bei St Andrews, Fife",
+      "text": "Moderner Links von 2000, so geformt, als läge er seit Jahrhunderten an der Küste – jedes Loch mit Blick aufs Meer.",
+      "website": "https://www.kingsbarns.com/"
+    },
+    {
+      "name": "Royal Dornoch – Championship Course",
+      "holes": 18,
+      "location": "Dornoch, Highlands",
+      "text": "Abgelegener Klassiker hoch im Norden, berühmt für seine erhöhten, kuppelförmigen Grüns.",
+      "website": "https://www.royaldornoch.com/"
+    },
+    {
+      "name": "Trump Turnberry – Ailsa",
+      "holes": 18,
+      "location": "Turnberry, Ayrshire",
+      "text": "Leuchtturm, Felsenküste und Blick auf Ailsa Craig – einer der schönsten Küstenabschnitte Schottlands."
+    }
+  ],
+  "sections": [
+    {
+      "title": "Startzeiten auf dem Old Course",
+      "html": "<p>Für den Old Course gibt es drei Wege: die Verlosung zwei Tage im Voraus, die Warteliste am Starter-Häuschen für Einzelspieler und Pakete autorisierter Reiseveranstalter mit garantierter Startzeit. Für alle gilt eine Handicap-Grenze; die aktuellen Werte stehen beim St Andrews Links Trust.</p>"
+    },
+    {
+      "title": "Gepäck und Kleidung",
+      "html": "<p>Regenkleidung und Mütze gehören auch im Juli ins Gepäck. Viele Clubs haben Kleiderregeln im Clubhaus – Sakko oder zumindest ein Kragenhemd für den Abend einplanen.</p>"
+    }
+  ],
+  "faq": [
+    [
+      "Wie bekomme ich eine Startzeit auf dem Old Course?",
+      "Über die tägliche Verlosung (Ballot), als Einzelspieler über die Warteliste am Starter oder mit einem Paket eines autorisierten Anbieters. Die aktuellen Regeln stehen bei St Andrews Links."
+    ],
+    [
+      "Wann ist die beste Reisezeit?",
+      "Mai bis September. Im Juni und Juli sind die Tage am längsten, im Mai und September ist es ruhiger und oft günstiger."
+    ],
+    [
+      "Brauche ich ein Handicap?",
+      "Auf den bekannten Links ja. Viele verlangen eine Höchstvorgabe, oft um Hcp 24 für Herren und 36 für Damen. Den Nachweis mitnehmen."
+    ]
+  ],
+  "sources": [
+    {
+      "title": "VisitScotland – Golf",
+      "url": "https://www.visitscotland.com/"
+    },
+    {
+      "title": "St Andrews Links",
+      "url": "https://www.standrews.com/"
+    }
+  ],
+  "factsCheckedAt": "2026-12-17"
+}

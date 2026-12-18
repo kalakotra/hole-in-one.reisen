@@ -1,0 +1,102 @@
+{
+  "type": "destination",
+  "slug": "deutschland",
+  "title": "Deutschland",
+  "country": "Deutschland",
+  "region": "europe",
+  "sort": 15,
+  "metaTitle": "Golfurlaub in Deutschland: die schönsten Golfregionen",
+  "metaDescription": "Golfurlaub in Deutschland: Golfregionen von der Lüneburger Heide bis Bayern, Plätze wie Green Eagle und Gut Lärchenhof, Reisezeit und Tipps für Golfhotels.",
+  "teaser": "Heide, Seen und Alpenblick: Deutschland hat über 700 Golfanlagen – und einige Plätze, für die Golfer aus ganz Europa anreisen.",
+  "facts": {
+    "bestTime": "Mai – Sep",
+    "flight": "mit Bahn oder Auto",
+    "climate": "Sommer tagsüber 20 – 26 °C",
+    "character": "Heide, Wald, Seen, Voralpen"
+  },
+  "months": {
+    "ideal": [
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "good": [
+      4,
+      10
+    ],
+    "hot": [],
+    "rainy": [],
+    "cool": [
+      3,
+      11
+    ],
+    "closed": [
+      12,
+      1,
+      2
+    ]
+  },
+  "intro": "<p>Golfurlaub muss nicht weit weg sein. Deutschland hat eine der größten Golfszenen Europas, und viele Regionen haben sich auf Golfgäste eingestellt – mit Hotels, die Greenfees verschiedener Plätze bündeln.</p><p>Im Norden prägen Heide und Kiefernwald die Plätze, etwa südlich von Hamburg in der Lüneburger Heide. Im Rheinland und in Bayern finden sich Turnierplätze und große Golfresorts, an den Seen in Mecklenburg ruhige Anlagen in weiter Landschaft.</p>",
+  "courses": [
+    {
+      "name": "Green Eagle Golf Courses – Porsche Nord Course",
+      "holes": 18,
+      "architect": "Michael Blesch",
+      "location": "Winsen (Luhe), Niedersachsen",
+      "text": "Austragungsort der Porsche European Open; gilt als einer der schwersten Plätze Deutschlands.",
+      "website": "https://www.greeneagle.de/"
+    },
+    {
+      "name": "Golf Club St. Dionys",
+      "holes": 18,
+      "location": "St. Dionys bei Lüneburg",
+      "text": "Heide- und Waldplatz am Rand der Lüneburger Heide, ruhig und traditionsreich."
+    },
+    {
+      "name": "Golf Club Gut Lärchenhof",
+      "holes": 18,
+      "architect": "Jack Nicklaus",
+      "location": "Pulheim bei Köln",
+      "text": "Turnierplatz, auf dem jahrelang die German Masters ausgetragen wurden."
+    },
+    {
+      "name": "Quellness Golf Resort Bad Griesbach",
+      "holes": 18,
+      "location": "Bad Griesbach, Bayern",
+      "text": "Eines der größten Golfresorts Europas mit mehreren Plätzen, Thermen und Hotels."
+    }
+  ],
+  "sections": [
+    {
+      "title": "Golfregionen im Überblick",
+      "html": "<ul><li><strong>Hamburg und Lüneburger Heide:</strong> Heideplätze, Kiefernwald, kurze Wege aus der Stadt.</li><li><strong>Rheinland:</strong> Turnierplätze rund um Köln und Düsseldorf.</li><li><strong>Bayern:</strong> Resorts im Rottal, Plätze mit Alpenblick im Voralpenland.</li><li><strong>Mecklenburgische Seenplatte:</strong> Resortanlagen in weiter Natur.</li><li><strong>Baden-Württemberg:</strong> Plätze am Bodensee und im Kraichgau mit Weinbergen.</li></ul>"
+    },
+    {
+      "title": "Tipps für die Buchung",
+      "html": "<p>Viele deutsche Golfhotels bieten Pakete mit Greenfees auf mehreren Plätzen der Region. Fragen Sie bei Wochenendreisen früh nach Startzeiten – an Samstagen und Sonntagen haben Clubmitglieder oft Vorrang, und Gästestartzeiten sind knapp.</p>"
+    }
+  ],
+  "faq": [
+    [
+      "Wann ist Golfsaison in Deutschland?",
+      "Von etwa April bis Oktober. Viele Anlagen sind auch im Winter geöffnet, dann aber oft mit Wintergrüns und Einschränkungen."
+    ],
+    [
+      "Brauche ich einen DGV-Ausweis?",
+      "Für Greenfee-Spieler verlangen die meisten Clubs einen Nachweis der Mitgliedschaft in einem anerkannten Golfclub mit Handicap."
+    ]
+  ],
+  "sources": [
+    {
+      "title": "Deutscher Golf Verband",
+      "url": "https://www.golf.de/"
+    },
+    {
+      "title": "Green Eagle Golf Courses",
+      "url": "https://www.greeneagle.de/"
+    }
+  ],
+  "factsCheckedAt": "2026-12-17"
+}

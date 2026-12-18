@@ -1,0 +1,101 @@
+{
+  "type": "destination",
+  "slug": "thailand",
+  "title": "Thailand",
+  "country": "Thailand",
+  "region": "asia",
+  "sort": 10,
+  "metaTitle": "Golfurlaub Thailand: Hua Hin, Phuket & Reisezeit",
+  "metaDescription": "Golfurlaub in Thailand: Black Mountain, Pineapple Valley und die besten Plätze in Hua Hin und Phuket, beste Reisezeit von November bis Februar und Caddie-Tipps.",
+  "teaser": "Tropische Plätze, Caddies an jeder Bahn und Hua Hin als ältestes Golfziel Asiens – Thailand ist Golf mit Service im Winter.",
+  "facts": {
+    "bestTime": "Nov – Feb",
+    "flight": "ca. 11 Std. ab Frankfurt nach Bangkok",
+    "climate": "Winter tagsüber 28 – 31 °C",
+    "character": "Tropisch, Berge, Seen"
+  },
+  "months": {
+    "ideal": [
+      11,
+      12,
+      1,
+      2
+    ],
+    "good": [],
+    "hot": [
+      3,
+      4,
+      5
+    ],
+    "rainy": [
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "cool": [],
+    "closed": []
+  },
+  "intro": "<p>Golf in Thailand heißt: jeder Spieler mit eigenem Caddie, Plätze in tropischer Landschaft und Greenfees, die selbst mit Caddie-Trinkgeld günstiger sind als in Südeuropa. Von November bis Februar ist es warm, aber nicht drückend.</p><p>Hua Hin, drei Autostunden südlich von Bangkok, war schon in den 1920er-Jahren Sommerresidenz des Königshauses und hat den ältesten Golfplatz des Landes. Heute liegen dort und in Phuket einige der besten Plätze Asiens.</p>",
+  "courses": [
+    {
+      "name": "Black Mountain Golf Club",
+      "holes": 27,
+      "architect": "Phil Ryan (Pacific Coast Design)",
+      "location": "Hua Hin",
+      "text": "2007 auf ehemaligem Dschungel- und Ananasland angelegt, Austragungsort mehrerer Asian-Tour-Turniere.",
+      "website": "https://blackmountainhuahin.com/"
+    },
+    {
+      "name": "Pineapple Valley Golf Club (ehemals Banyan)",
+      "holes": 18,
+      "architect": "Pirapon Namatra",
+      "location": "Hua Hin",
+      "text": "Natürlich modellierter Platz von 2008 mit Blick auf Berge und Meer, bekannt für seinen Service."
+    },
+    {
+      "name": "Royal Hua Hin Golf Course",
+      "holes": 18,
+      "location": "Hua Hin",
+      "text": "Der älteste Golfplatz Thailands, direkt hinter dem historischen Bahnhof der Stadt."
+    },
+    {
+      "name": "Blue Canyon Country Club – Canyon Course",
+      "holes": 18,
+      "location": "Phuket",
+      "text": "In einem ehemaligen Zinn-Tagebau angelegt, Seen und Schluchten prägen das Spiel."
+    }
+  ],
+  "sections": [
+    {
+      "title": "Caddies und Trinkgeld",
+      "html": "<p>Auf fast allen Plätzen ist ein Caddie Pflicht oder üblich. Caddie-Gebühr und Trinkgeld werden meist getrennt bezahlt; die üblichen Beträge hängen vom Platz ab und stehen oft am Starter. Caddies kennen die Grüns – ihren Linien zu folgen spart Schläge.</p>"
+    },
+    {
+      "title": "Abseits des Platzes",
+      "html": "<p>Hua Hin bietet Nachtmärkte, den historischen Bahnhof und lange Strände; der Nationalpark Khao Sam Roi Yot liegt eine Stunde südlich. Viele Golfreisen verbinden eine Woche Hua Hin mit ein paar Tagen in Bangkok oder auf einer Insel.</p>"
+    }
+  ],
+  "faq": [
+    [
+      "Wann ist die beste Reisezeit?",
+      "November bis Februar. März bis Mai ist sehr heiß, von Juni bis Oktober regnet es häufig, meist am Nachmittag."
+    ],
+    [
+      "Wie komme ich nach Hua Hin?",
+      "Vom Flughafen Bangkok etwa drei Stunden mit Transfer oder Mietwagen; Hua Hin hat außerdem einen kleinen Flughafen mit wenigen Verbindungen."
+    ]
+  ],
+  "sources": [
+    {
+      "title": "Tourism Authority of Thailand",
+      "url": "https://www.tourismthailand.org/"
+    },
+    {
+      "title": "Black Mountain Golf Club",
+      "url": "https://blackmountainhuahin.com/golf"
+    }
+  ],
+  "factsCheckedAt": "2026-12-17"
+}
